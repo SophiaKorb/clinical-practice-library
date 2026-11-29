@@ -43,6 +43,10 @@ jobs:
       - run: node tests/diagnosis-release-reconciliation.cjs
       - run: node tests/consumer-editorial-boundaries.cjs
       - run: node tests/expanded-external-resources.cjs
+      - run: node tests/provider-audit-77.cjs
+      - run: node tests/external-provider-eligibility-audit.cjs
+      - run: node tests/community-referral-scope-qa.cjs
+      - run: node tests/pr48-clinical-privacy-referral-regression.cjs
       - run: node tests/community-guide-individual-index.cjs
       - run: node tests/community-guides-online.cjs
       - run: node tests/clinical-resources-qa.cjs
