@@ -16,3 +16,7 @@ Integrated #63 source-constrained TAY search aliases and #64 results jump/focus 
 ## Test-harness correction
 
 Head 7d49ba29cc1900ea4b80b379f96896dd6da994e8: site 46267979980 PASS, integrated print 46267980474 PASS, TAY print 46267980007 PASS; rendered 46267980001 FAIL at line 98 (job 141362166077) because the result-jump check ran while on the preserved classic finder. Restored an explicit canonical-finder navigation before checking the new link; kept all assertions. Fresh exact-head CI required. The earlier smoke and combined checks reported 159 and 209 checks with zero failures, but are not a substitute for the failed full run.
+
+## #53/#55 source-reviewed finder integration
+
+Carried the source-reviewed 108-entry overlay, 26 Spanish equivalence URLs/12 families, specific bilingual search terms, explicit age-uncertainty panel, and filter-respecting family expansion. Applied exact matching hunks; reconciled overlaps with later community metadata, TAY search aliases, published ADHD overlay, modern reader labels and shortcut. Unclassified fallback excludes community/referral records to prevent unsupported referral eligibility. Existing 813 canonical records unchanged. Updated old tests' 615-count assertions to 813; retain source-equivalence and source-specific test invariants. No live route verification claimed, no visual or interactive clinical-tool changes. Exact-head QA pending.
