@@ -28,3 +28,7 @@ Compared original 609-row baseline, integrated #49 and current 813-row canonical
 ### Birth–5 regression after provider reconciliation
 
 Head df4c480175136b3ffc9d1fccfe94468a55051dcd site run 46268787262 failed at the inherited arbitrary Birth–5 ceiling (<52). Independently recomputed the population logic from canonical metadata and source overlay: 64 Birth–5 entries; 59 directly tagged Early childhood, 9 supported by inspected source overlay (overlap 4), zero other entries, zero minimum-age contradictions. Replace ceiling with exact reconciled count and per-item evidence/minimum-age assertions; preserve all other ranking, age and source tests. Re-run all exact-head QA.
+
+### Reversible catalog audit and classic compatibility
+
+Head 33676ee265bf439bfce4f42f2ca9cb0f10001199 site run 46269005294 failed the historical classic finder byte-invariant. Restored classic finder HTML/CSS to exact production blobs (the old caret is not used by the canonical finder). The provider reconciliation changes 79 of 813 records, 170 field values, zero stable URL/order changes. Added docs/qa/2026-11-29-provider-catalog-delta.json with exact before/after records and source/current blob IDs; regression reconstructs the original full catalog blob and original 615-prefix blob, validates each audited post-change record and field list, and rejects all unrelated edits. No waiver of classic or catalog integrity; the documented intentional metadata corrections are reversible. No new clinical approval. Fresh exact-head checks required.

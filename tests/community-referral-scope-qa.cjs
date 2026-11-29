@@ -8,8 +8,7 @@ const data=JSON.parse(read('resources/clinical-finder-data.js').replace(/^global
 const {matchesAge}=require('../resources/clinical-finder.js');
 const loc=read('resources/community/index.html');
 const online=read('resources/community/online-lgbtq-resources.html');
-const finder=read('resources/clinical-resource-finder-classic.html');
-const css=read('resources/clinical-finder.css');
+const finder=read('resources/clinical-resource-finder.html');
 const record=url=>{const r=data.resources.find(x=>x.url===url);assert(r,'Missing '+url);return r};
 const pride=record('/resources/community/index.html#pride');
 assert(!matchesAge(pride,'children'),'University campus space is not a child service');
@@ -29,9 +28,8 @@ assert(online.includes('Separate direct help (chat, text and message boards) is 
 assert(online.includes('href="https://translifeline.org/hotline/"'),'Canonical primary-provider hotline missing');
 assert(!online.includes('href="https://apply.translifeline.org/hotline/"'),'Outdated alternate hotline destination');
 assert(loc.includes('older passport instructions that conflict with current')&&loc.includes('https://travel.state.gov/en/passports/apply/unique-needs/sex-markers.html'),'STARS legal caveat must link to issuing agency');
-assert(finder.includes('<span class="cpl-finder-caret" aria-hidden="true"></span>'),'Decorative caret should be CSS only');
-assert(!finder.includes('aria-hidden="true">⌄'),'Ambiguous text caret should not return');
-assert(css.includes('.cpl-static-nav__more summary .cpl-finder-caret'),'CSS caret affordance missing');
+// The old menu/caret belonged to the now-frozen classic finder, not the canonical finder.
+assert(finder.includes('/resources/finder-live-ui.js'),'Canonical finder missing its current navigation');
 assert.equal(data.resources.length,813,'Do not lose or add unrelated finder resources');
 assert.equal(new Set(data.resources.map(r=>r.url)).size,data.resources.length,'Duplicate finder URL');
-console.log('PASS review-only referrals: 813 entries preserved, only verified program age bounds, campus scope, canonical hotline, legal caution, CSS caret');
+console.log('PASS review-only referrals: 813 entries preserved, only verified program age bounds, campus scope, canonical hotline, legal caution, canonical finder route');

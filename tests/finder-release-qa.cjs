@@ -10,10 +10,32 @@ const blobSha=s=>crypto.createHash('sha1').update('blob '+Buffer.byteLength(s)+'
 const originalFinder=read('resources/clinical-resource-finder-classic.html');
 assert.equal(blobSha(originalFinder),'22667416bd741b709eb1ee47905aa60ba066bfb6','Original finder HTML must be byte-exact');
 assert.equal(blobSha(read('resources/clinical-finder.js')),'9e99f42d783625953e0e46cba9a4aa8cb16329c5','Original matcher must remain unchanged');
-// Published 615 records must remain byte-identical as a prefix; append-only community index is separately verified.
+// Preserve the exact pre-audit catalog through a reversible, individually enumerated correction ledger.
 const sourceCatalog=JSON.parse(read('resources/clinical-finder-data.js').replace(/^globalThis\.CPLFinderData\s*=\s*/,'').replace(/;\s*$/,''));
-const publishedPrefix='globalThis.CPLFinderData = '+JSON.stringify({...sourceCatalog,resources:sourceCatalog.resources.slice(0,615)})+';\n';
-assert.equal(blobSha(publishedPrefix),'93105c462d65d0b7766cc84564264ed345379fb7','Original 615 resource records changed');
+const delta=JSON.parse(read('docs/qa/2026-11-29-provider-catalog-delta.json'));
+assert.equal(delta.originalCount,813);
+assert.equal(delta.changedRecords,79);
+assert.equal(delta.changedFields,170);
+assert.equal(delta.changes.length,79);
+assert.equal(new Set(delta.changes.map(x=>x.index)).size,79);
+assert.equal(blobSha(read('resources/clinical-finder-data.js')),delta.currentBlob,'Audited catalog has unreviewed changes');
+const restored=sourceCatalog.resources.slice();
+let reviewedFields=0;
+for(const x of delta.changes){
+ assert.equal(x.before.url,x.url);
+ assert.equal(x.after.url,x.url);
+ assert.equal(restored[x.index].url,x.url);
+ assert.deepEqual(restored[x.index],x.after,'Reviewed post-audit record changed: '+x.url);
+ const actual=[...new Set([...Object.keys(x.before),...Object.keys(x.after)])].filter(k=>JSON.stringify(x.before[k])!==JSON.stringify(x.after[k]));
+ assert.deepEqual(actual,x.fields);
+ reviewedFields+=actual.length;
+ restored[x.index]=x.before;
+}
+assert.equal(reviewedFields,170);
+const originalCatalog='globalThis.CPLFinderData = '+JSON.stringify({...sourceCatalog,resources:restored})+';\n';
+assert.equal(blobSha(originalCatalog),'a17555746c8a76f41cb2d2b234e4586ee46e5465','Unreviewed change to 813-entry production catalog');
+const publishedPrefix='globalThis.CPLFinderData = '+JSON.stringify({...sourceCatalog,resources:restored.slice(0,615)})+';\n';
+assert.equal(blobSha(publishedPrefix),'93105c462d65d0b7766cc84564264ed345379fb7','Pre-audit 615-record source prefix not recoverable');
 const html=read('resources/clinical-resource-finder.html');
 const ui=read('resources/finder-live-ui.js');
 const engine=require('../resources/finder-lab-engine.js');
