@@ -1,0 +1,10 @@
+# Non-visual CPL integration — 2026-11-29
+
+DRAFT partial candidate; no release authorization. Production frozen at 306454869e52bf99c88ea69e497c6f7ec27763f7. Parent 28f9bec3aee7a2922e8ea3fdd8ba10d075e59fd5 includes #88/#90 (201 changed paths; no PDF or canonical finder changes). #90 static passed, rendered failed (44356040521; job 134984280240): caution exists in closed details. New test opens disclosure via keyboard, retains assertion. Final integrated CI required.
+
+- #87: five independent source/test blobs and distinct homepage hunk reconciled with #88.
+- #84/#89: six generation/QA scripts and workflows from #89 exact head; CI artifacts only, not website PDF publication. Preserve approved originals. Derived PDF publication still gated.
+- #94: dated AASM comparison paragraph and reference only; no interactive lab, worksheet or finder overlay. Medical review remains open.
+- Hold #21/#24 and #79/#81/#82/#91/#92/#93/#94 new visual/interactive tools, associated navigation, overlays and tool workflows. Existing published tools retained.
+- Published release lineage: #86 (source #85), #80, #78, #76, #73, #66, #67, #65, #61, #52, #50, #44, #43. This is not proof every older review hunk is superseded; older source/age/referral, finder, parent education and clinical guide branches require path-level disposition. Do not close or claim full coverage.
+- No original PDF edits, canonical finder changes, PHI, permission changes, merge or deployment. Clinical, source currency, privacy, legal, rights, native AT/zoom, physical print, tagged PDF and explicit owner approval gates remain open.

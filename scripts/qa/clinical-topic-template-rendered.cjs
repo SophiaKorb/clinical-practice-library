@@ -32,6 +32,10 @@ const sampleFormats=['index','care-partner','case','client-workbook','formulatio
     const route='/resources/clinical-topics/'+slug+'/index.html';
     const response=await page.goto(origin+route,{waitUntil:'domcontentloaded'});
     assert.equal(response.status(),200,'Missing clinical-topic index '+slug);
+    const evidence=page.locator('main details').filter({has:page.locator('summary',{hasText:'Evidence and appropriate use'})});
+    assert.equal(await evidence.count(),1,'Missing unique evidence disclosure '+slug);
+    if(!(await evidence.evaluate(el=>el.open))){await evidence.locator('summary').focus();await page.keyboard.press('Enter');}
+    assert(await evidence.evaluate(el=>el.open),'Evidence disclosure cannot open via keyboard '+slug);
     const text=await page.locator('main').innerText();
     assert(text.includes('These original teaching aids have not been independently validated as assessment or treatment protocols.'),'Missing honest validation caution '+slug);
     assert(text.includes('Evidence and appropriate use')&&text.includes('About using these resources'),'Missing reader-facing source links '+slug);
@@ -62,7 +66,11 @@ const sampleFormats=['index','care-partner','case','client-workbook','formulatio
      for(const format of sampleFormats){
       const response=await page.goto(origin+'/resources/clinical-topics/'+slug+'/'+format+'.html',{waitUntil:'domcontentloaded'});
       assert.equal(response.status(),200);
-      const body=await page.locator('main').innerText();
+      const evidence=page.locator('main details').filter({has:page.locator('summary',{hasText:'Evidence and appropriate use'})});
+    assert.equal(await evidence.count(),1,'Missing unique evidence disclosure '+slug+'/'+format);
+    if(!(await evidence.evaluate(el=>el.open))){await evidence.locator('summary').focus();await page.keyboard.press('Enter');}
+    assert(await evidence.evaluate(el=>el.open),'Evidence disclosure cannot open via keyboard '+slug+'/'+format);
+    const body=await page.locator('main').innerText();
       assert(body.includes('These original teaching aids have not been independently validated as assessment or treatment protocols.'),'Missing source caution on '+slug+'/'+format);
       const over=await page.evaluate(()=>Math.max(0,document.documentElement.scrollWidth-document.documentElement.clientWidth));
       assert(over<=2,'Overflow '+slug+'/'+format+': '+over);
