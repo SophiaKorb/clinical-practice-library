@@ -8,3 +8,7 @@ DRAFT partial candidate; no release authorization. Production frozen at 30645486
 - Hold #21/#24 and #79/#81/#82/#91/#92/#93/#94 new visual/interactive tools, associated navigation, overlays and tool workflows. Existing published tools retained.
 - Published release lineage: #86 (source #85), #80, #78, #76, #73, #66, #67, #65, #61, #52, #50, #44, #43. This is not proof every older review hunk is superseded; older source/age/referral, finder, parent education and clinical guide branches require path-level disposition. Do not close or claim full coverage.
 - No original PDF edits, canonical finder changes, PHI, permission changes, merge or deployment. Clinical, source currency, privacy, legal, rights, native AT/zoom, physical print, tagged PDF and explicit owner approval gates remain open.
+
+## Finder and provider-reader reconciliation (second checkpoint)
+
+Integrated #63 source-constrained TAY search aliases and #64 results jump/focus with browser and static regressions, preserving original 813 catalog records. #69 dated November 17 source notes for Project FOCUS, Teen Lifeline, and La Frontera now replace the three exact older reader entries only; preserve conflicting official intake/consent/text-route statements and verify before referral. No new source retrieval claimed. Original guide text/PDF, catalog descriptions and metadata unchanged; remaining catalog/provider reconciliation is open. Retain all previous tests and add 640px reflow equivalent. New exact-head CI required.
