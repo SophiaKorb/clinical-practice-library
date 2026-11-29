@@ -25,6 +25,7 @@ jobs:
       - run: node tests/supervisee-assignments-editorial.cjs
       - run: node tests/library-navigation.cjs
       - run: node tests/nonvisual-access-reconciliation.cjs
+      - run: node tests/inventory-restoration.cjs
       - run: node tests/navigation-destinations.cjs
       - run: node tests/child-population-filter.cjs
       - run: node tests/online-lgbtq-resources.cjs

@@ -1,0 +1,27 @@
+{
+  "baseCount": 768,
+  "restored": [
+    "/resources/clinical-depth/assessment-decision-report-planner.html",
+    "/resources/clinical-depth/caregiver-session-support-map.html",
+    "/resources/clinical-depth/child-caregiver-treatment-selection.html",
+    "/resources/clinical-depth/complex-dissociation-functional-care.html",
+    "/resources/clinical-depth/complex-personality-longitudinal-care.html",
+    "/resources/clinical-depth/dissociation-function-observation.html",
+    "/resources/clinical-depth/episode-context-function-map.html",
+    "/resources/clinical-depth/index.html",
+    "/resources/clinical-depth/neuropsych-evaluation-access-validity.html",
+    "/resources/clinical-depth/psychosis-bipolar-longitudinal-care.html",
+    "/resources/clinical-depth/self-harm-safety-continuity.html",
+    "/resources/clinical-depth/substance-use-cooccurring-care.html",
+    "/resources/clinical-depth/substance-use-parallel-care-map.html",
+    "/resources/start-here.html"
+  ],
+  "resultCount": 782,
+  "heldClinicalEvidence": {
+    "path": "resources/diagnoses/comprehensive/sleep-conditions.html",
+    "reviewPR": 94,
+    "reviewHead": "1534e0b2c19c0a82e56ff0ac93790fc4b105d6a8",
+    "sourceBeforeHold": "6b1bca61d9dec14ea484ea5d0f2f79f23dff963e",
+    "reason": "Independent qualified sleep-medicine review pending; retain original sources and existing print accessibility wording."
+  }
+}
