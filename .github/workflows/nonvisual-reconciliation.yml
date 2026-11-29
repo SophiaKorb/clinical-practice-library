@@ -1,0 +1,32 @@
+name: CPL historical review path reconciliation
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'docs/qa/2026-11-29-reconciliation-pins.json'
+      - 'docs/qa/reconcile-review-paths.py'
+      - '.github/workflows/nonvisual-reconciliation.yml'
+permissions:
+  contents: read
+jobs:
+  read-only-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Compare pinned historical reviews without applying any patch
+        run: |
+          python3 docs/qa/reconcile-review-paths.py
+          python3 docs/qa/reconcile-editorial-pr7.py
+          python3 docs/qa/verify-pr7-attribution.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cpl-historical-review-path-disposition
+          path: qa-artifacts/nonvisual-reconciliation/
+          if-no-files-found: error
+          retention-days: 30

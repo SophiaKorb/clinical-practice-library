@@ -101,3 +101,14 @@ body[data-family="true"] .toc a{font-size:.875rem}
 .diagnosis-route{margin:0 0 21px;background:#e8f0e7;border:1px solid #b4caba;border-left:4px solid #477f67;border-radius:0 10px 10px 0;padding:13px 17px;line-height:1.45}
 .diagnosis-route a{display:inline-flex;align-items:center;min-height:44px;font-weight:760;color:#205b46;text-underline-offset:3px}
 @media print{.diagnosis-route{border-color:#888;background:white}}
+
+/* First keyboard stop: bypass the navigation and sticky toolbar. */
+.cpl-skip{position:fixed;top:-150px;left:12px;z-index:1000;padding:12px 16px;border:2px solid #244b3b;border-radius:8px;background:#fffdf9;color:#1f2a24;font-weight:800;text-decoration:underline}
+.cpl-skip:focus{top:12px;outline:3px solid #244b3b;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.cpl-skip{display:none!important}}
+
+.page-shell > .guide{min-width:0;max-width:100%}
+.generic-table-wrap{max-width:100%}
+.generic-table th,.generic-table td{overflow-wrap:anywhere;word-break:break-word}
+@media(max-width:860px){body:not([data-family="true"]) .callout{grid-template-columns:minmax(0,1fr);gap:6px}body:not([data-family="true"]) .callout strong{white-space:normal;overflow-wrap:anywhere}}

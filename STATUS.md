@@ -8,7 +8,7 @@ Updated September 30, 2026.
 - assessment and screening-tool records
 - 8 Arizona Barrier Support school-toolkit records
 - Clinical Handout Library collection records
-- 155 indexed catalog records total
+- 156 indexed catalog records total (separate from the 813-entry public resource finder)
 - clinical-question pathways
 - de-identified assessment verification gaps
 

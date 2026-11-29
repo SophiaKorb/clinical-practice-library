@@ -1,0 +1,1865 @@
+{
+  "baseline": "c1ddbaa1b0b8219778669a1b9e3a527a92b101d9",
+  "review": "a125a5a3192f5d9269da83c9c89b9d3f699b7722",
+  "auditRun": 46275827672,
+  "archivePreserved": 248,
+  "authorAlreadyCurrent": 19,
+  "changed": [
+    {
+      "path": "resources/about-authorship-curation-sharing.html",
+      "before": "a06b726498a8d33488b95c36766eda9697473f4a",
+      "after": "3b7b60443cdf1cb41e09d980fbf4c0fa8ba2c385",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/arizona/developmental-disability-autism-behavioral-health.html",
+      "before": "3c0f8084c75312bfc637f180ec4978c1ed5d6683",
+      "after": "f9a2919cca65e7a76a8620517de8744a4539c31b",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/arizona/homeschooling-parent-guide.html",
+      "before": "909aa6ac8c8e828af85072bd725d51a28d0c45ae",
+      "after": "61b488882ee682b5276f67fc3f095cd75ca1defa",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/arizona/iep-504-clinician-guide.html",
+      "before": "beffff442e7109f017aa080e5b20fa3158a1a7d6",
+      "after": "ab8abbb344db6c984a0df0238569898f4aca1566",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/arizona/iep-504-my-child-has-a-diagnosis.html",
+      "before": "512fb8014a9d689b4583d50226a778bf68e91f91",
+      "after": "588192571e77c70fdc448dcc655da86fd46b790d",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/assessment/adhd-autism-trauma-differential-matrix.html",
+      "before": "7e7940fdccd0ed8c16036af628c2b9cbb9886e56",
+      "after": "add73c345446776cf6b922404d73874a7f3bdc16",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/assessment/assessment-start-here.html",
+      "before": "55c783244826afcbb0f52e58b82c3e3cd925cde3",
+      "after": "9e0f4c718ac6a291d5ba545e034e5d8855307b1c",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/assessment/broad-intake-depression-anxiety-outcomes.html",
+      "before": "c438ce6dbcc8e4089a14f28614f3da61416e0b51",
+      "after": "bac07b871275bab38774fb9058e7f71d0f1dabd3",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/assessment/broad-intake-form-downloads.html",
+      "before": "b7eda2b9ab97dfc858ab135df2922db485873163",
+      "after": "aa3f96b165a06643b1dd8de4b793a3424254e322",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/assessment/free-official-measure-source-guide.html",
+      "before": "6a9ac3d0945fee2b6aced1b2d2a26728b583904c",
+      "after": "7d9e5121efdbec83756d6489b51d873b057c4428",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/assessment/functioning-disability-formal-testing.html",
+      "before": "bcd6431dbe0d0ac6f9614179f435d5dbdc0975dc",
+      "after": "31b92f1e29d9aba85a67de90d10ed8a46a69841a",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/assessment/functioning-formal-testing-downloads.html",
+      "before": "452f941bb5ea2fd4e6e2134c763064d8bcb4f192",
+      "after": "ca63b6e987311e9e2c311122a249432972a90ff6",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/assessment/ocd-bipolar-psychosis-substance-use-form-downloads.html",
+      "before": "02859b67b3bac4a55dd4bed2d4bfb94b11ccdbad",
+      "after": "33c3242b511fb745e4e2c22e28ea27a6215fea5d",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/assessment/ocd-bipolar-psychosis-substance-use.html",
+      "before": "295e1474d77292a193756dcf45cc3de5dfc74b22",
+      "after": "ac529601f7f84aef29a6d3a7261edd502edbf148",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/assessment/pediatric-developmental-form-downloads.html",
+      "before": "7551cacc61e467cfd7c9176c4e373ddff8903397",
+      "after": "84d0196203d88c88e256bd93a3c05626f69753f5",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/assessment/pediatric-developmental-neurodevelopmental.html",
+      "before": "003479bff03e371371f9742aed3a4fbf6c1c7472",
+      "after": "a5c6a9092eaba1e8dd8b99a9c0553b19f3c038b5",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/assessment/spanish-assessment-forms.html",
+      "before": "0478ebc6cabef96759b9e513be98300ee6c5ec3e",
+      "after": "45b93ea72fcf47ec039b66d1770383ad483f287e",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/assessment/trauma-ptsd-dissociation-safety.html",
+      "before": "dd40649c6e379763739a800af39cc3f2128d165a",
+      "after": "202effc06f56dbc71be2337944ef5925803ea5e1",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/assessment/trauma-safety-form-downloads.html",
+      "before": "b4a647e481dfa366e085eac68769269379f0b892",
+      "after": "8c87c721909b4cec174665a44a297c022c7bb196",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/california/developmental-disability-autism-behavioral-health.html",
+      "before": "06c9616c87e258cd24352dce20b128bdb21c469a",
+      "after": "3dd9ebb764ec63532e38ddb414b52098c5609760",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/california/homeschooling-parent-guide.html",
+      "before": "22b0b1bae909813a237548386eb59ceea3d8766a",
+      "after": "a6454a152e1c769e81de8ec44413b6ee540473ca",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/california/school-access.html",
+      "before": "377f4a6f004882b593e271dabe9bb7d66085427d",
+      "after": "b6a4174ec1ef2a1f003af50c88901c3c6e87e927",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/arizona-como-conseguir-iep-504.html",
+      "before": "8ebd7f941aaff4599d6ce02bdee5eadab9fa79bc",
+      "after": "e56d74b57216317cdabe7ffc4527738ee9d74118",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/arizona-homeschool.html",
+      "before": "b60bac12d9eae2f79876eb6aa9b90e5ff17c8ab9",
+      "after": "69f54faafe59ac62da506f73b67175d261076768",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/arizona-mi-hijo-tiene-diagnostico.html",
+      "before": "c2ba080af067ff9476a8bbc593531e359ba5aea1",
+      "after": "193d566567645797261eb8ebf93e0ed53a7a47bd",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/california-discapacidad-autismo-salud-conductual.html",
+      "before": "09a20b8bb21f84d13928da14384b123adc14d50b",
+      "after": "1a94f1c3b503eb6fa768514c0cf22ae0d5191f91",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/california-homeschool.html",
+      "before": "7fc278162269c2a2f1ff945541651695b172e792",
+      "after": "c3cba9f6d724ab8d69783f08f02ed4f5cfe8b888",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/california-iep-504.html",
+      "before": "3693d37727b9814217448f2db6fb5c80676e39fb",
+      "after": "d37989323a494c0809b4e48b780c836e0d6ee93f",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/empiece-aqui.html",
+      "before": "81838bbcde9e16ea411a03be11d3c475645bc7bb",
+      "after": "8af4a3dd150b916bf6c485ca656951a3daa89b50",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/encuentre-un-recurso.html",
+      "before": "b25c40e035f689e17f7c6fc5da99cb02483e03ed",
+      "after": "7399f511a596c958b32af0d98fca3ffbe4d8cd86",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/formularios-oficiales-evaluacion.html",
+      "before": "2582a17b7a3c1f43710366b15119e8661edb214b",
+      "after": "d74423d35bc782f8edd173a109b102ef79d220b1",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/amistad-seguridad-pares.html",
+      "before": "272b844212c52d37f44175a51e393914ce2c9600",
+      "after": "a0d9b4dca85dfe924d80573bc1a8d81e04eb8d7f",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/anclaje-al-presente.html",
+      "before": "d8c60abdae9bb34562d2e9027492f09de0140e4b",
+      "after": "69ae499b79405e120423ae2d980f8d55f5aa8ea0",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/apoyar-atencion-aprendizaje-casa.html",
+      "before": "8287c959db2e28b4bb75e6a30a451f970896626a",
+      "after": "90e4c855a76ea3945708e6681dc488690b22b10c",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/atencion-aprendizaje-casa.html",
+      "before": "47f8dcf7692479ae98db3fa6117403a7e2c7839a",
+      "after": "f860f093a3109e4c8859ef4338257620bb79d271",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/autismo-guia-rapida-familias.html",
+      "before": "c080907b7a3d4907700761c5d23cdfaefbf417ed",
+      "after": "d47b2de498c89f0fec03f753e2f599ca5bcf273d",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/ayudar-hermanos-conflicto.html",
+      "before": "301f7651ba6618dfad353c3c467d71bf773e5995",
+      "after": "ac8a19353a766c35564c106f7891dec1657563e8",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/comprender-conducta-ninos-autistas.html",
+      "before": "2ac36fb05ecc0466333e19ea931601e28f4af9a5",
+      "after": "fb18c933089f476a8d2f2ea3c72386c736950ab7",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/conducta-ninos-autistas.html",
+      "before": "573e663dc87be7da14dfe473f946d779f9a61e9a",
+      "after": "d377270ff4829f6db162d5c870e96c6ab8e3c1be",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/conexion-social-educacion-casa.html",
+      "before": "a80e97599b2d8dfcb9ab5926caad814a25d29329",
+      "after": "5cabaf0867a5d4a028ad148b2e38a8da40a9db19",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/conexion-social-homeschool.html",
+      "before": "fe99f664dfe4f7b42ecdb101b88ee3ab567ab870",
+      "after": "cf2ca0161daff7e18d91d2dc5b957314454b406f",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/conflicto-reparacion-limites.html",
+      "before": "5e9729ad7b436ed1236f4ef0222d4e67f3709f8b",
+      "after": "df50bde60d4ffad90377472e51256eb42fb39389",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/criar-en-medio-del-desacuerdo.html",
+      "before": "46444cb4f242e0f4a2c79ec5161312ad748c1fd0",
+      "after": "d1b5075c5253aa3231b31692952e5c16775992ff",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/cuando-evitar-hace-crecer-ansiedad.html",
+      "before": "537d25162e7682cddaac668bbd6d501ac99d7f7a",
+      "after": "67d46cd420780ab66e7936d2ea9a1f3dab01cec1",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/cuando-la-duda-quiere-garantia.html",
+      "before": "9247aaadf3b0dbf9feaa3f5c2b486688e92af6d0",
+      "after": "5bf553bc8b60566d7d9eb7cb75f3d555093c0bc0",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/dbt-claro-util-paciente.html",
+      "before": "e0d298716d47f923ed4a4ac002f3a0ce19f81648",
+      "after": "568000ab2a6c01df639bb4683c453434f83fc342",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/despues-escuela-aterrizar.html",
+      "before": "d4c1c1249ff34c9b6bdba88bb78a34e6408fc19b",
+      "after": "5b3a2afb4d50785f546ee0e6c9d0338cc9bd0cf6",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/en-lugar-de-gritar.html",
+      "before": "0259eb94c83826a69b6035b245e4b64bb37b9201",
+      "after": "ccbebc0bde604b3d4527c5644af4f7b995065c7c",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/guia-observacion-abc.html",
+      "before": "109f93e819f75dd633cb7c3b3baafcc19b1ab8f7",
+      "after": "fbc023ff0e5f4178542fc01b60eac508ec1c6d28",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/hacer-crisis-suicida-mas-segura.html",
+      "before": "744831c4e166c7b27be5d701436006bf61ee68f3",
+      "after": "dcffd5069396162b4099eea58e426e6f98f87e63",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/hacer-dormir-mas-probable.html",
+      "before": "450476b4de3d5b2875127633b77138f9dfca21af",
+      "after": "5985e09b3188da8be8f65c0218a359f5ea3eb609",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/hacer-espacio-duelo.html",
+      "before": "3f7330793be5a434b5140038b2428216d1adda76",
+      "after": "d36f0845e9dffee26733ea685c042a3e0b11c96a",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/hacer-mas-segura-crisis-suicida.html",
+      "before": "806f9d532ee50ef0e2ba27b452f5bab9638246cd",
+      "after": "3dcc9c4786961ac7d78c539dc45e28b6bfd2c5ef",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/hacer-transiciones-mas-faciles.html",
+      "before": "e91c4ebf671fd408920227941720c90928e57664",
+      "after": "8d430f1a0ca99906da7b54d19c8a0f360ce3778a",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/hechos-suposiciones-preguntas.html",
+      "before": "28f0d0aa4a0a2c5a9cd0bb6893a5e0c5adf04f2f",
+      "after": "a4e0fe547b59c60365f0b112dbdb587a5a5547df",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/higiene-dificil.html",
+      "before": "b347bd7c6e9578915f7c3943c2987383a9a65375",
+      "after": "68757278ec80e2f93b360e2b2551f3fe61756ade",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/higiene-tareas-dificiles.html",
+      "before": "f6c29b622d6cce12928f15cff0b1636bf1722230",
+      "after": "18382a16427f753ec29345fd2893cac4a1064c10",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/hijo-enfocado-casa.html",
+      "before": "41372ca428a1984bb0ee28240335990e989f23e1",
+      "after": "276d19da15b3fd1f0b39e133003e7a89dcd4529d",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/hoja-preparacion-plan-seguridad.html",
+      "before": "bd424596508177925ff70fe081328896c1db7205",
+      "after": "685206d5a69214b53e3ce3d246ba58eacbda14ce",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/justicia-flexibilidad.html",
+      "before": "6511bbcb23e99925313f57cc565024ddb93f7433",
+      "after": "05c1074115bd57786e626aa64ab93f4829c7a5a5",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/mapa-poner-tarea-en-marcha.html",
+      "before": "992245793ccff5ccc470f571ed8e96f6607abaed",
+      "after": "9a19ff60a68757913a71949b10d246593b12151e",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/mapa-senales-cuerpo-necesidades.html",
+      "before": "ebfcbba5284953a643cd093e212f861b623cc94d",
+      "after": "c0b3d0976f48f68d36177ac1969ff8e9fe419f5d",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/mi-mapa-duelo.html",
+      "before": "8f1ec0d09848f2f152bf0ff98d76900e8488d2f6",
+      "after": "31ab149c34dfea6ba3190ed2795c241ed1b8a926",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/mi-mapa-transicion.html",
+      "before": "d27c229e442187e7305c4e0712b1552a0446311b",
+      "after": "625225e3f839af214a962643db19f7d80a2a948b",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/mi-menu-anclaje.html",
+      "before": "07e55781d17483f9a344ee99de7dd47cb29e9a3b",
+      "after": "7424027d37cc82215fee0d506688cfee0beef63f",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/mi-plan-reducir-riesgos.html",
+      "before": "f1ebd48c1168f5a2f2bfdaf415d72cc704ae43f1",
+      "after": "fff1e2c233a419f66db0e88b13ad009c725d45ac",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/muestrame-lo-que-necesitas.html",
+      "before": "ed62d1d0c003d8f1977fa714697e7edbd723f51e",
+      "after": "a3bf3728ab11778ca90799e0ee10660176d54f09",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/nino-pequeno-mas-sentimiento-que-lenguaje.html",
+      "before": "f86f52e195387ab3ee0dbc008da962b4449021b7",
+      "after": "d933d69e0e80d16efec2616f2d7af63a9dffe543",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/nota-antes-de-ponerle-nombre.html",
+      "before": "51c1bd7361c10a453162ef1075e0ca307f2fe44f",
+      "after": "e5538edc93c0faaec529f98a6e9e73f5559dd626",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/pasos-pequenos-depresion.html",
+      "before": "0cd0519085905e3fc410736af10f3aef726b92fd",
+      "after": "813ae8e30d44a4bed2281f38f94a63a9d3fc8b27",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/plan-cuidado-personal.html",
+      "before": "9a4542c3014f96880e1a435031d8e94cdacc6b7f",
+      "after": "005cd58f264b4cb02afc736e4f0cf37b7f82ff45",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/plan-incertidumbre-epr.html",
+      "before": "d47371b74b9ca1b9a5b0b35b4064c7c2c99eb292",
+      "after": "c2eb664b0b7ce69ef73acc92d47fb9914b652a72",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/planes-empezar-terminar.html",
+      "before": "d6cb1a176f9c289903b68f2e988697c38c269c1b",
+      "after": "43f5d8a11a02391ec58f692568aa81a72188e881",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/preparacion-plan-seguridad.html",
+      "before": "64e837208573edd38b7fc013e7942b48f7035790",
+      "after": "de31d869ed0ae029e6b2761fe594312161b3ce5a",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/prepararse-practicar-regularse.html",
+      "before": "3948b7511e05db820a9052e3dc148ee3d2bb5fc9",
+      "after": "9f36a559ad8578903367a719547f346c87786510",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/reducir-danos-consumo-sustancias.html",
+      "before": "e03bea8b2c760a67008269ed6b5b8a304006ef6c",
+      "after": "08e21026b1a3b74eb6aa49b5c379124997a8fe33",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/reducir-danos-consumo.html",
+      "before": "fbdc83ff7b6144df275be709e8e60d4d7c880ea5",
+      "after": "6cf674a500015d58b427f7aab269abe9430ac3e9",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/reducir-danos-sustancias.html",
+      "before": "fbdc83ff7b6144df275be709e8e60d4d7c880ea5",
+      "after": "6cf674a500015d58b427f7aab269abe9430ac3e9",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/reinicio-conflicto-hermanos.html",
+      "before": "af08bf6df8c0be81711cabf65e5232b20d37f02e",
+      "after": "409d941e9e3af20a8efa4cec7ccd6a8b55fd64aa",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/reinicio-despues-escuela.html",
+      "before": "413e00361389ad4492b9ce275a1687e337a88b32",
+      "after": "8cdd3a51990dd61b17efb2db9349f564cdba5bbf",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/respuestas-crianza-claras-apoyo-proactivas.html",
+      "before": "b3546aae100dfe459b0a3dd130b6096f20a9010f",
+      "after": "a207f92739357d537a4b2b406b78f1258a15aaed",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/senales-emocionales.html",
+      "before": "9efe6ca72f6967a8be1e1de22b1c66ff445023fe",
+      "after": "c448f3631a792a7cf54e71d5d6f9c7b112b17b2c",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/sobrecarga-sensorial-recuperacion.html",
+      "before": "82564f09afd7c130603d0204e9e1204e9d7b8071",
+      "after": "355d7705e8da358f7d0d32d60e71ffdc2403116c",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/sospecha-sobredosis-opioides.html",
+      "before": "46cd0ed3a775c37b91814fd2a9b64611fee87b28",
+      "after": "d731ac3ee673f00dd2f9f1a869195ae57e87c95a",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/tabla-semanal-tareas.html",
+      "before": "6f4ff772038064102755258a43f23284902ef754",
+      "after": "8c9f1e3d642be05819f95effebc944eba3e15c67",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/tareas-hogar-mas-faciles.html",
+      "before": "47e9369441e46efc5b6bbda7b4ab21daef7d4153",
+      "after": "b8cc24afee80a029450bc7ab33e0250835718549",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/tarjeta-contactos-crisis.html",
+      "before": "0c80f4054480f97be642ed276f5cce226766b1ac",
+      "after": "7d2299bad0458eedd201f327534488d111b732f6",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/tarjeta-rapida-anclaje.html",
+      "before": "f8b6021fb54e30fcd7a069239b7a41a9c73ba439",
+      "after": "8a1e9dcd6fade30ece214edc1fefe872e9d5f5e7",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/tarjetas-posibilidades-perspectiva.html",
+      "before": "5f4219260b8908e3e623492d78367074c88b3550",
+      "after": "a5182db526a1f917a3b604aa4e8cd9eb4b34a939",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/tomar-perspectiva-sin-adivinar.html",
+      "before": "ba35a51a1c32b8498b599f4262a78da02d835f72",
+      "after": "739c3191b9294c94405c4566415319eda5ad07f1",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/handouts/transiciones-son-un-puente.html",
+      "before": "f1ee75398fbf33a64ae587e748630d9602a48f37",
+      "after": "381c107b548e8c94b3037326def71c231126e486",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/barrera-escolar-a-apoyo.html",
+      "before": "210dd9093a31d43b2c52a8665e9dbb9b22ad3640",
+      "after": "173b98b30fbfd4fda088cb9ae83ac75c0efed70e",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/clinical/ansiedad.html",
+      "before": "2595815175165f008ff32e931600bf4ecfa512c6",
+      "after": "e82d6b2ebc259087d82c406a8c91253378f26c51",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/clinical/autismo.html",
+      "before": "f0b222277965f40b305b6d67125a3b45a2b69d01",
+      "after": "617a4aee8b94ec2a6f397256014330285fef107d",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/clinical/conflicto-persistente-odd.html",
+      "before": "e1e473b211c5dcc8a6e96f5d575bdbae4dd1ddbc",
+      "after": "b75943fec8f491955fe8e96e4d6ce49d26a2cabd",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/clinical/depresion.html",
+      "before": "22cef4866a5c79c337c4eb0092cbe54157977bf9",
+      "after": "5b73f50052bedef4acd6d8cd26ba17c10bf9af2b",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/clinical/discalculia.html",
+      "before": "a68a59ce4863a52a89182c3e0af675e9b03f9687",
+      "after": "3ad9f87eced083cba904d62af7ea93611098b895",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/clinical/disgrafia.html",
+      "before": "df07e3b710750afcde2b8254f81f283f26599ecb",
+      "after": "2ae03086c174729996046b407bde194d293cc20a",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/clinical/dislexia.html",
+      "before": "7e5c5ab9b6920286249364278b70d1c79328c8e6",
+      "after": "51b765cfc38f38305053cfcf91cc9e099d522cfb",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/clinical/tdah.html",
+      "before": "60c9f81be86889ce3ef92a949e973de5dd47e0a5",
+      "after": "46aeef315e27b87201c30c9c3caab860d6609595",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/homeschool/ansiedad.html",
+      "before": "1b0b60dc04a34e0bb66a9caa756bd82fecb80f9f",
+      "after": "452fb80667769aeaf383f34402ee57902aac5f56",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/homeschool/autismo.html",
+      "before": "d730aaa7253f3454393d5d308d1a174fc79be549",
+      "after": "6ffab9b5e7b262ade5f795d16a11ae0498cf1f4a",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/homeschool/conflicto-persistente-tnd.html",
+      "before": "afbc6de5169159eaa1a4996b8cbce2bdd7371bb1",
+      "after": "4dc634509592406baf1dff4f266189d036f2a33c",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/homeschool/depresion.html",
+      "before": "66da89045218d2d714f58850bf71fbaf44ad7384",
+      "after": "cf26eee469e2bb12d4b49d2773b14f59509806d8",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/homeschool/derivacion.html",
+      "before": "ca281e03d0addf1ba9f08324d0aa520cd8b1c4a3",
+      "after": "3622cf8be7b2252eb5848efdbebb30efe1f209e8",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/homeschool/discalculia.html",
+      "before": "2ed15f8575b2ca83e8fb1b0e9de1038974452dbb",
+      "after": "a4c4f4df20ac30ae494b67ac2759fc969baf7e42",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/homeschool/disgrafia.html",
+      "before": "7c6bf35ce19e45d3e0a07718040f5b59a5e2c777",
+      "after": "9aedd9848cc1aa3e16154aa386b6a4ecae8b1e0b",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/homeschool/dislexia.html",
+      "before": "8202021e60bb0b005babf1cd440eda85c6620701",
+      "after": "a5af1bc186faaa01d4d318a7f39358b52ce98ed3",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/homeschool/start-here.html",
+      "before": "98f0db8cb1ce84b1728133dd3d0050dcbcb415b1",
+      "after": "7c8d099f4e14048612715b3d9461fd2b214ec3fe",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/homeschool/tdah.html",
+      "before": "1a789492616186e63da0527de0f2c86290567810",
+      "after": "6e5c8e6c258307e48d940aa92b6cb6649b358279",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/iep-504-preparacion-reunion.html",
+      "before": "497cd2deccb320585a36830e12e1722f8f613cd0",
+      "after": "f424e5c63bc90d1755a0b73d4780640c40a44b24",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/plain/ansiedad.html",
+      "before": "ca08ea47f5b20ac17a6411cf5bdeab4969d5d899",
+      "after": "0a4e4735fc07c09fca595d8159c9e3cba69ea265",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/plain/autismo.html",
+      "before": "62070719b2a639e5ce79f68e51f118d340b29a5a",
+      "after": "18b94b94ee7187fa1017df9c6466de35da05f56f",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/plain/conflicto-persistente-odd.html",
+      "before": "a50ba5f47be70321f4e120f866c0d1b779e7961b",
+      "after": "cc34d882c929468184478f6defa3edfcee478efa",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/plain/depresion.html",
+      "before": "354a2806c1973136bf35b0c78f5fe2b90651ba07",
+      "after": "d00351d21f2aa24ddc1693d2b5bde85d8c213b8f",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/plain/discalculia.html",
+      "before": "74c9ce606b0128b7b97e6e090f571967e734992f",
+      "after": "ce5d1eb1265feea486cdec6ea313d8c787a51153",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/plain/disgrafia.html",
+      "before": "257cf9fd75601f2c832871f2723948cbdfc0ca79",
+      "after": "3d4ef1ba1ca17cfa12bdc8e532c019b273c0220d",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/plain/dislexia.html",
+      "before": "f1936e1e607f0f43b4014379291ef5159598dddd",
+      "after": "d2944e08956e254e80a145af1693a26e22121367",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/plain/tdah.html",
+      "before": "72e91b38e451824d4037b8bd8218a94e36a8a7b3",
+      "after": "33284ae3cbd0bddb838adf0e6e889d6ec26736c5",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/es/school/registro-implementacion-apoyos.html",
+      "before": "1cdf3b516dbde7256579187f97bb4c9d08abdce9",
+      "after": "3e09a48353dca1b65198ca8fa185a413d6320a6c",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/abc-observation-guide.html",
+      "before": "fafaf947d3de41a136488d029ee6f14e49145b51",
+      "after": "faf1eb16c5b99f8b480d1d5d6b63764ecfb5b588",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/after-school-is-a-landing-not-a-launch.html",
+      "before": "ccddc0f01dcb2f6f45898ff3c5696a2b7d0d169a",
+      "after": "7c260e97fe06efb822141a83feb525e1a39ba7c1",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/handouts/autism-family-cheat-sheet.html",
+      "before": "80a6f93f80a6593de55386dc4183a77eb78642b0",
+      "after": "9f4b327385457a581e69573c54a8bb0c622be55c",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/body-clues-and-needs-map.html",
+      "before": "c490eadfcf76fdca4d708c1c0d8f2a7a2474b6a7",
+      "after": "43596335e1134d19b1c4b30aa622da84e24fd271",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/clear-supported-proactive-parenting-responses.html",
+      "before": "0e00e51473ce8326a31061969db003db88a048de",
+      "after": "11cea13eb18b46b23e77274e67ef74fc883b364f",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/conflict-repair-and-boundaries.html",
+      "before": "9023950bc8ecbe41ef53db05b113cfd9c39f7c29",
+      "after": "16ecdcb54d2ccb89de44a43df25e3a0017aacf3b",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/crisis-contact-card.html",
+      "before": "95e4b033aea7fc312154a20439d0912d2a44bbf7",
+      "after": "78c78ca64bfa2bc13a5feeaecb234712e24bfe0f",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/emotion-signals.html",
+      "before": "c831dd5c20994cfe677ca141e11e6ffff08d43d9",
+      "after": "08fb959be018b4d6cf249c63bbb0e0e20eb00203",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/facts-guesses-and-questions.html",
+      "before": "bb6b0e3eb0fcefab00076a9a511e4afed6dc9ecc",
+      "after": "d56c225ed0be06f3df59da30a9065bd47a486ea9",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/fairness-and-flexibility.html",
+      "before": "3d56b34e57d1a8b00526f06636d1f6ba8771d1e4",
+      "after": "b40c4575c37c0f2bf17e9dc99e71c0ee7ffc1b6f",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/friendship-peer-safety-family-guide.html",
+      "before": "b020ff24c562b5d4b523a182d5de486bbf03cd65",
+      "after": "7831bde8c50f9d3a08dbb3cc662f98bb8a66e63b",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/grounding-quick-card.html",
+      "before": "fb6806d0355e028ca443adf14224302743f37f50",
+      "after": "df28ceef65bb339c9f4c6acff76f64855e2ddbc0",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/grounding.html",
+      "before": "a5787a150f2d9d8564487e9c0fdce6ad8b0a5776",
+      "after": "01206523fbf955ae9e9bfda5601ee22ad6248996",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/helping-chores-go-more-smoothly.html",
+      "before": "cdc1ca1b9ea8f4d5437fe093583ba7ad3657765b",
+      "after": "8cc346e9fd5317c659630b5b90d9f263f507d016",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/helping-siblings-through-conflict.html",
+      "before": "2782758cd137f112ec2f242ce15d1f108b5e1989",
+      "after": "ce4fc88ba044ef6a9f2a105ed86c5d2eee0469b2",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/helping-your-child-prepare-practice-and-regulate.html",
+      "before": "2cde11b3353fc74d4b1f3eb3df3c054fdd947dce",
+      "after": "4ec802932a18ddab25ce546bbecf36f3d3106d72",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/helping-your-child-stay-on-task-at-home.html",
+      "before": "bc86230f416af1a2eebbd0833e2b60c6666c1228",
+      "after": "9ae05f826d17f4fc6a1ed64ee50a55a562ebf3c8",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/handouts/homeschool-social-connection-family-guide.html",
+      "before": "0ed7d6f9aa6dee67013bbfc6b0330a3a85c8396e",
+      "after": "fd8585a3b46af13bd1fc359870cbea62f7a10ca1",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/instead-of-yelling.html",
+      "before": "62a045dc73ca0fc7dbd28e41be3d778c24aff141",
+      "after": "3b8c9248c73c939520ee23b01f50f4c7e61212e4",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/making-a-suicide-crisis-safer.html",
+      "before": "983ad5a7c6cdb37815040d0779c42ffa445939d2",
+      "after": "3d1a6430d606f7a48406f17210a4526d313515ae",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/making-plans-easier-to-start-and-finish.html",
+      "before": "fb887c933bbd76d93b3671184822dce335f4e70f",
+      "after": "b8944cee1be87f81eb5272ed16fa53914131ea3a",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/making-room-for-grief.html",
+      "before": "94ec684f3a0f0b512d18101f540aaef194e486f2",
+      "after": "a9a5978686b9eb4966052ff7cb60f065e48b5d16",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/making-sleep-more-likely.html",
+      "before": "9bd4fca1e8f19ec6d693506c95bcba2760aac47f",
+      "after": "3da75b0ccf228b79a74de95a559130ea63cbf603",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/handouts/making-transitions-easier.html",
+      "before": "ef906fb91199646dfe0a9b00adac8754294ed277",
+      "after": "51200c6beb31421a2f82a73675a8f3894ffbf31d",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/my-after-school-reset-plan.html",
+      "before": "71f880efd900995e759c2b4665693d3f95f45e26",
+      "after": "76a19e783f8fd68c003a627e59ac71a055f97bfa",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/my-grief-map.html",
+      "before": "d7547a3a56bd8885fe719e30c989010fc8e8394c",
+      "after": "1809c159763e49da018ad8410e8b27cc4d8c076f",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/my-grounding-menu.html",
+      "before": "3331ea52da7d2b8bcd4002c85e3cbadeeaed53c7",
+      "after": "bf9c30c892bdc1888b099f497c18e6cd502b333f",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/my-lower-risk-plan.html",
+      "before": "d31cb842d6a1bcb7512886c63cd734e59e7c0bc3",
+      "after": "3bc8d0076dc3a17dbb871a4a3a6969a36bb4c3e0",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/my-personal-care-plan.html",
+      "before": "2e45f003a069d011fb01c8ae6c409e0c9a8767fe",
+      "after": "ea3235eed4ca1e4944f508718b74774912598dec",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/my-transition-map.html",
+      "before": "f5738ed990b8e6ad7978490cdf4e0ad142ee1fa6",
+      "after": "e7e74381db1de050cfe1f19cebea74862210d24a",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/my-weekly-chore-chart.html",
+      "before": "1191abb10b597923945c4487c8751595b8462e87",
+      "after": "598e6ed9cc0eb06c8cdc7e276685bee7818ec882",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/notice-before-you-name-it.html",
+      "before": "73736ae6b914797d0e3bb8432ecfb1a562f17f88",
+      "after": "bf8ce9c1ec2a16fedca7bed16391507f93ba9059",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/parenting-across-disagreement.html",
+      "before": "9d3c0026589cabb635f29297d293a9290d498b58",
+      "after": "502737c559a131602a1f291fb9a0f50836bc3fa0",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/perspective-possibility-cards.html",
+      "before": "ce390d46480f41a68a60b5e6dff26b4793ae0412",
+      "after": "22e2bfcd53b74b6c2aa588016a6aac03bf479901",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/perspective-taking-without-guessing.html",
+      "before": "9e65486ce158ad2cd9e8be27c0000ee1f6316f77",
+      "after": "c7c1d628b5c132f2b88b5a25636ef3a84d800b9a",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/reducing-harm-when-substance-use-is-part-of-the-picture.html",
+      "before": "93d09c9f478224c6bf41562bcbfe5b715857848a",
+      "after": "021081a6ae0f7c6d16b6f15a9b28f23ac3df0b29",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/safety-planning-preparation-sheet.html",
+      "before": "99be3a05b2daaa197f0860cb1ec5e8bad6a73242",
+      "after": "a015b35c84fee0b42e3468decdc9c452d3fcf33b",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/handouts/sensory-overload-and-recovery-plan.html",
+      "before": "37630d35d14e05618551b34c13cc151bd9170e3b",
+      "after": "202b93affb711d4329b725319da6ff6a25691f17",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/show-me-what-you-need.html",
+      "before": "665af84c8c6e984ba0b7a5631c09ef9dc1ad8f2a",
+      "after": "a937399415952d1fdfc84ab170b324cb6204a53f",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/sibling-conflict-reset.html",
+      "before": "1730a3ddadcefdc65f4772cc15786ae77257b879",
+      "after": "495c61d7b2a15e9711d04d6c2fb98bd83c7baed1",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/small-steps-when-depression-shrinks-your-world.html",
+      "before": "98c1820979fd2c2e4981064c4b20125a355528a6",
+      "after": "e4c887f598a3f58180456623c98f23cf4f2a2d5e",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/handouts/supporting-attention-and-learning-at-home.html",
+      "before": "9a7456491556379dfdd0d4af3a0e05d57e36de46",
+      "after": "6024cd47ff444ae37293f849a1e1bdebdd2443ee",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/task-launch-map.html",
+      "before": "bf4c02f7fdbf189be6d6efca9dac5a6eaa3bc1c4",
+      "after": "0507ab2dc5f05bef609c9c54b9771a2b665ac93f",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/transitions-are-a-bridge.html",
+      "before": "94317c6e67063a04bc197f3bb577260a6fa58d7f",
+      "after": "fe749b4fca29ce03266720e0e95b0cfb5c14053a",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/uncertainty-practice-plan-and-my-erp-practice.html",
+      "before": "e30f36483a6a6bed53f2b45f3b33224352f81612",
+      "after": "2bb901977f5c6621007bc6b9f0d55503810b1e7a",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/understanding-behavior-in-autistic-children.html",
+      "before": "dc091d166db104ae13d812dfff77460d02481595",
+      "after": "023384a8804bd4ca34d2532612d9ada893da187d",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/when-a-young-child-has-more-feeling-than-language.html",
+      "before": "58686ad88ba43bb0e8d2a44697a6804432925374",
+      "after": "bf5fad0f2c3601e2c07487e45a360b5500c1ad01",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/when-avoidance-makes-anxiety-bigger.html",
+      "before": "69904d35c0e4863eebaf1241470ebd7281aff6c1",
+      "after": "312e9e1745edef96e654aca78e0a0b6b7364062c",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/when-doubt-wants-a-guarantee.html",
+      "before": "a6a60bb27faaec5b8cf3768b13a2287c22879895",
+      "after": "e58ac9247e973c4bd00c58949ae35806df78beed",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/handouts/when-hygiene-tasks-are-hard.html",
+      "before": "9caef4c1b1c93cf6fb793f0540a4fcd1a40b7b2c",
+      "after": "af403a126902e4e492f20e1c90f41ea58be8c9a0",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/index.html",
+      "before": "45d44e9c17fd90287034e661fdc46c78932f1ee2",
+      "after": "35a58774ff832451bc5ae1276d641754c147c845",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/school/clinical/adhd.html",
+      "before": "686c1486cdb1f901fe6e85a6600f7922258148eb",
+      "after": "c32aca6107d73a5b3aa47ac18c8d1159d22da211",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/school/clinical/anxiety.html",
+      "before": "1292726a47eea38e5659882d3e8fbb2364207040",
+      "after": "519c20676d6dd64cc854c44791c9bca8afff9d14",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/school/clinical/autism.html",
+      "before": "53aba356da41cf1acc7aaa76421c5f0f735f22f5",
+      "after": "ca29aa21d25f3be9defecd0759f7fb60294a434d",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/school/clinical/depression.html",
+      "before": "244672e782a02e58d324dbfde7ba62a0d0904ae7",
+      "after": "9eccaf45376cf697857cc82a04c079ceea9e46a8",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/school/clinical/dyscalculia.html",
+      "before": "4b7be85f1f6aa8bba5dbe79092665b79b804fc9e",
+      "after": "74467aa26dabd1e2a2b061acbab3a845272fca8b",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/school/clinical/dysgraphia.html",
+      "before": "baaa523ba997739f883cfd66601e9aa16b8f198d",
+      "after": "62c889973e735c6d26820803791f1da01730ee98",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/school/clinical/dyslexia.html",
+      "before": "1a2fa4175d3e83507061be26768ea5560445558b",
+      "after": "7835b6964409e34dce97157a7393167edf99fd13",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/school/clinical/persistent-conflict-odd.html",
+      "before": "2a2dcda748c189b618dfd49610771a37dcd02e89",
+      "after": "7f13337f15f60798d2ccaced86eca7b1b0cf59c6",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/school/from-school-barrier-to-support.html",
+      "before": "26486d152b7f972080382724f48a254fa9a306e6",
+      "after": "70b2d9d55f36bb0de7cd9dd37a89fac2047e122d",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/school/homeschool/adhd.html",
+      "before": "d10ad0996832b84c10269349487efe143c030e6f",
+      "after": "a77842ef2c1c1a0cecb081e5b459a07c323463b5",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/school/homeschool/anxiety.html",
+      "before": "d40e1ab08a0920b529d9e7089dc5bddc88a23839",
+      "after": "fb9e9b358671a99bb50de5212a03fe90d61e2637",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/school/homeschool/autism.html",
+      "before": "86fba8bc265e00daaa97e086a4663e5a78ee16b5",
+      "after": "da2f770a3e59c21b40871f53b48fef3b9da65b7b",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/school/homeschool/depression.html",
+      "before": "69fed0c3d89a702cc06637c7daee8be3a22f06a5",
+      "after": "3c41e0dca3af53b00e02b81dbf431bd60d1a2697",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/school/homeschool/dyscalculia.html",
+      "before": "7572d00f16039d7ba3146786d02f220fa06b1636",
+      "after": "f28ed5db7eb63a5d88fc50537b0846b664b60535",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/school/homeschool/dysgraphia.html",
+      "before": "00e814b491f6faf3e1e8651d76ef82ee30762fdd",
+      "after": "ef80674ce5aea40622aae31966c6b18879feff7a",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/school/homeschool/dyslexia.html",
+      "before": "b948168f3adfb15007b50bf890e0a227ca11752c",
+      "after": "c5291a099986e2f504b53e791756f442874956f4",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/school/homeschool/getting-outside-help.html",
+      "before": "6824e5ea6152423d8ab89ce90d90654a77e01dfc",
+      "after": "1680cc7980dafac4fbda2b2f9cd952f661f9bc47",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/school/homeschool/persistent-conflict-odd.html",
+      "before": "33fdb7f9f07653e701a477c101be04519afdb7ae",
+      "after": "834d29df46e0da3e2b0f4e87de2c5f85ec50b676",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/school/homeschool/start-here.html",
+      "before": "05ace273fbc6bf2dd210f31e1bf0dbd61bbad0ce",
+      "after": "0aead6d02610de22d8bb254b6d23a30a570b2de6",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/school/iep-504-meeting-preparation.html",
+      "before": "1db93be045ec1bd9510a3bb082682f066a7c96be",
+      "after": "5af21bdbc71783bb7e816b779fd53c8c54422e0e",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/school/school-access-official-reference.html",
+      "before": "9fcd00af04bab2183e4473c37826ff9ee86a9b3c",
+      "after": "b492127b6218c2a2dc51b364e8bb1d78bb13abd7",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/school/school-support-implementation-log.html",
+      "before": "57b3cc058825d7faeb52b2e6052360206cbf161f",
+      "after": "6784d82059569ea187a70e44edb643a340f3f7f0",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/therapy/act-psychological-flexibility-practical-toolkit.html",
+      "before": "2aaff862cdcdbd619eee77f633e8b80a7c1d5e73",
+      "after": "f6a9cd9535037a95d702ba0a6f54722c6fe23362",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/therapy/act-psychological-flexibility-start-here.html",
+      "before": "26d4e9da7bb0ba01dea4894ba91b6a98bdc85e2d",
+      "after": "75b27db2e348f4ac68a0575f1ecb7c43dd9f6ea0",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/therapy/anxiety-exposure-ocd-practical-toolkit.html",
+      "before": "d2d11894afb1a3a10b7d212c2f6d9afa10c71aaf",
+      "after": "0cc1a87ec4ef1464be76ba1876032db45195df33",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/therapy/autism-peer-relationships-bullying-social-safety.html",
+      "before": "7d77a7dc4c595fc5129759039de3619b755c878c",
+      "after": "9e1752c4db361c1ded8bc9aba8d60eb0dc395e1d",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/therapy/cbt-behavioral-activation-practical-toolkit.html",
+      "before": "62b5ca0db2c634e6db2130ab0622f7d4094563d2",
+      "after": "3efea2ef80756173c9c0682d872f68d327f67040",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/therapy/cbt-behavioral-activation-start-here.html",
+      "before": "955a91fff3c3681c5d886dbb19e60996e48df85a",
+      "after": "df887ca292ed313176a3c7e56c8406abeaa3c2f1",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/therapy/child-adolescent-parenting-family-practical-toolkit.html",
+      "before": "ee5e2f5f743d2865d26799957167e58421650117",
+      "after": "c31ee27b9e2b4841a3bc7d8c518d9c42d212b128",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/therapy/child-adolescent-parenting-family-start-here.html",
+      "before": "3c5f391c6c3747e4252b74201cef920eea021aed",
+      "after": "4ea3e844a2edae4139b62d8771e8c138460bad3b",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/therapy/clinical-practice-manuals-authoritative-source-guide.html",
+      "before": "49d88853d41158b6cccc20954f4359823de52fc8",
+      "after": "c0d4442051abb8cd33f7c7916e282415c075d8d9",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/therapy/communication-supports-toolkit.html",
+      "before": "4fa8abe7d38d639b6790fb6afc93634c68f6c487",
+      "after": "be5c93e7e662d59da993516d7929903ac12f5d72",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/therapy/dbt-informed-emotion-regulation-practical-toolkit.html",
+      "before": "bfb7e4feec5e36ead8e7903c0cea35c284dd13d2",
+      "after": "d9616d3ae772e832033c3310017f1bcfad1fdf0a",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/therapy/dbt-informed-emotion-regulation-start-here.html",
+      "before": "6478ebb0589da97249f2c93aaf63e672800a333f",
+      "after": "2b432a1c3f473b6e3315ff71cabc9dd7cdb4acea",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/therapy/dbt-plain-useful-clinician-guide.html",
+      "before": "cf43fd9b4f9228b5875362ba93546133f8365a85",
+      "after": "6b2b53eb2fd40f1d8f53d7bda49eda3c62e33e6c",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/therapy/dbt-plain-useful-four-module-skills-curriculum.html",
+      "before": "b365f90e12fa638b19e6ecdf931083f50fce6644",
+      "after": "5b532d33cde5f0e81d554cdaeb78270c6c8488eb",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/therapy/dbt-plain-useful-patient-handout-pack.html",
+      "before": "c335bdb70f153d4abbcf36d1b7a76006aca9497e",
+      "after": "7ba4a1de8ed0cf282ce1707ce267813aa5cda50d",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/therapy/dbt-plain-useful-teaching-practice-guide.html",
+      "before": "9609b9b0ae24eda41e7a9560e48dad811e15a849",
+      "after": "2b9357a5eedb176ca9942b12032c79fe6a587c20",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/therapy/early-childhood-regulation-communication.html",
+      "before": "89d7c14fa9ec3ef282ec3fb8b92efd39e11578ea",
+      "after": "b4a5a2283e91e37538508533b105ab1a3e0fa4e1",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/therapy/motivational-interviewing-substance-use-practical-toolkit.html",
+      "before": "59ae9ff6c2dc72df68cb16cfb60ed4cb5277e006",
+      "after": "6739ef2367690909f91b2d1b588bb863a9c30a9e",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/therapy/neurodevelopment-child-behavior-parenting-resource-guide.html",
+      "before": "d162ddc271720d1314906842075dc89ab6ef615e",
+      "after": "bb4efdbea30c47f7bfedc1531bafc60a25597cb2",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/therapy/neurodevelopmental-executive-function-practical-toolkit.html",
+      "before": "874c882341ddee704addb7fb4f2e9b423a779fb5",
+      "after": "5e267ec250c7ea9c5fbc35e547d5f44a9db904d2",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/therapy/neurodevelopmental-executive-function-start-here.html",
+      "before": "ff84129e2f0ac5685ad7a80403c7239281218d7c",
+      "after": "717282e4b01976836972dfd8a93f709fee97efc9",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/therapy/ocd-and-uncertainty-clinician-companion.html",
+      "before": "02ba4eb810b878a232efe28c3ea681e4f18b3d3a",
+      "after": "d387c3896d65e3fe952e845b39d23d91fddcd59c",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/therapy/open-shareable-therapy-resources.html",
+      "before": "9481e79321e679db84d92abb84cb530515e0d056",
+      "after": "3a04aaaf0209880c2255a52b058449016aeab08a",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/therapy/personality-complex-presentations-practical-toolkit.html",
+      "before": "fd1ac561b67fbec9407e56bcf7acb0305ef9005c",
+      "after": "51e324972f82b6ed22aa13da48b7fc380b4a1e39",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/therapy/personality-complex-presentations-start-here.html",
+      "before": "21ba0f42e2169c130d3d9025bd4a2f7bf658134a",
+      "after": "9695b63d41eda2bb141d437144dd5b6163c0a450",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/therapy/psychosis-smi-rehabilitation-practical-toolkit.html",
+      "before": "b81b06a97174121abc281213d44f5c9788091c61",
+      "after": "46b52d856e3c30854c063fd6c8a3af708428601e",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/therapy/psychosis-smi-rehabilitation-start-here.html",
+      "before": "d68ea585cfad7b432e04b3f06561390298556ec6",
+      "after": "5b16cde044137a9cd5a870226193785b7ce7fdb9",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/therapy/relational-supportive-psychodynamic-practical-toolkit.html",
+      "before": "232e707c09ff6744bafb3508259d0678150730e6",
+      "after": "f7a73088660f5974ad08e6325e28e162327710da",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/therapy/relational-supportive-psychodynamic-start-here.html",
+      "before": "77b411a3009d7dc3484238585a7f6b1482786681",
+      "after": "5dc0814f4f79119913b0adf8907918d587d8fc7b",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/therapy/sibling-conflict-safety-power-repair.html",
+      "before": "c6f3f9a4bd01c13298810408fc7d595c48ee72b2",
+      "after": "122092161319dfe2de9dc550f35bdb667aee198d",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/therapy/sleep-pain-health-psychology-practical-toolkit.html",
+      "before": "d104bf2ce53a51b147164c5a30f7a000af5a3c29",
+      "after": "9b1dd4bea74fc705b913dcd958c4c3fda955842b",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/therapy/sleep-pain-health-psychology-start-here.html",
+      "before": "5bd506ad59a1b030b55dd7094b5ad97fe25811ad",
+      "after": "1a8e84031ca404bdcb89cbfcb8160deac161be4b",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/therapy/trauma-ptsd-practical-toolkit.html",
+      "before": "92c5f437697cedf2d48a9b365f2c63fe543b6ee0",
+      "after": "f281c7abd4e1cc1ca9e298a75c19e0c0179c1f85",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/trainees/last-psychiatrist-critical-guide.html",
+      "before": "82397d4a1aae9862d0967c67726946ac42457058",
+      "after": "05c018a86ac8c01086b626b15030a8f710444e99",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/trainees/three-essays-for-interns.html",
+      "before": "8e962d26a1f5f75d8f047bd91534d0525ca4aaf7",
+      "after": "31f5b2feef1acdfff2b9371714050b14063d7624",
+      "disposition": "copy-existing-review-blob",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/trauma/caregiver-family-youth-trauma-resources.html",
+      "before": "797660d5a245726acc419c8bd3d7b51be67169be",
+      "after": "450d51a3ed98155333ae3ab351ed506808cf9a20",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/trauma/children-families-trauma-curated-clinical-guide.html",
+      "before": "0778f205832361c8d86834bf9221625992100782",
+      "after": "2aca0743f3cefa8c95751b1bd83b4afbd9ee189d",
+      "disposition": "replace-author-only",
+      "historicalChange": "mixed-author-and-wording",
+      "remainingWording": "retain-current-wording; independent clinical/rights/editorial review before historical wording changes"
+    },
+    {
+      "path": "resources/trauma/foster-kinship-adoption-child-welfare.html",
+      "before": "2b0e954535a726ad08ec98de98361159e08a301f",
+      "after": "0857f13829d5452533e81839a9af5b51953b1c60",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    },
+    {
+      "path": "resources/trauma/trauma-school-neurodevelopment-crosswalk.html",
+      "before": "60ad6db39d74ceffc1177c1f04668e58100f809d",
+      "after": "960b251331c5ac03b6945764055022bff8c4127e",
+      "disposition": "replace-author-only",
+      "historicalChange": "author-only",
+      "remainingWording": "none"
+    }
+  ]
+}

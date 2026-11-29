@@ -19,11 +19,14 @@ jobs:
       - run: python scripts/check-local-links.py
       - run: python scripts/check-site-scripts.py
       - run: node scripts/check-catalog.cjs
+      - run: node tests/catalog-metadata.cjs
       - run: node scripts/check-school-guide-parity.js
       # The experimental DSM lab moved to its own project; the removed test no longer belongs here.
       - run: node tests/homepage-pathways.cjs
       - run: node tests/supervisee-assignments-editorial.cjs
       - run: node tests/library-navigation.cjs
+      - run: node tests/nonvisual-access-reconciliation.cjs
+      - run: node tests/inventory-restoration.cjs
       - run: node tests/navigation-destinations.cjs
       - run: node tests/child-population-filter.cjs
       - run: node tests/online-lgbtq-resources.cjs
@@ -33,13 +36,22 @@ jobs:
       - run: node tests/birth-to-five-resources.cjs
       - run: node tests/finder-lab-ux.cjs
       - run: node tests/finder-release-qa.cjs
+      - run: node tests/finder-postdeploy-review.cjs
+      - run: node tests/finder-source-audit.cjs
+      - run: node tests/finder-spanish-journeys.cjs
+      - run: node tests/finder-spanish-topic-discovery.cjs
       - run: node tests/adult-adhd-collection-qa.cjs
       - run: node tests/diagnosis-resource-hubs.cjs
       - run: node tests/condition-case-management.cjs
       - run: node tests/comprehensive-diagnosis-guides.cjs
       - run: node tests/diagnosis-release-reconciliation.cjs
       - run: node tests/consumer-editorial-boundaries.cjs
+      - run: node tests/clinical-depth-editorial-guards.cjs
       - run: node tests/expanded-external-resources.cjs
+      - run: node tests/provider-audit-77.cjs
+      - run: node tests/external-provider-eligibility-audit.cjs
+      - run: node tests/community-referral-scope-qa.cjs
+      - run: node tests/pr48-clinical-privacy-referral-regression.cjs
       - run: node tests/community-guide-individual-index.cjs
       - run: node tests/community-guides-online.cjs
       - run: node tests/clinical-resources-qa.cjs

@@ -43,11 +43,12 @@ for (const destination of [
 assert.equal((trauma.match(/class="trauma-destination"/g)||[]).length, 4);
 assert(!/conjoint work/i.test(trauma), 'Index should use plain-language joint-session terminology');
 const therapy = page(paths[1]);
-assert.equal((therapy.match(/<a class="shelf" href=/g)||[]).length, 12, 'All therapy shelves must navigate');
+assert.equal((therapy.match(/<div class="shelf-actions">/g)||[]).length, 12, 'All therapy shelves must expose direct guide and toolkit navigation');
 assert(!therapy.includes('href="/resources/therapy/treatment-plan-menu.html"'), 'Unreviewed menu should not be promoted');
 for (const slug of slugs) {
   const p = 'resources/therapy/'+slug+'-start-here.html';
   assert(links(therapy).includes('/'+p), 'Missing therapy shelf: '+slug);
+  assert(links(therapy).includes('/resources/therapy/'+slug+'-practical-toolkit.html'), 'Missing direct toolkit: '+slug);
   assert(links(page(p)).includes('/resources/therapy/'+slug+'-practical-toolkit.html'), 'Missing toolkit navigation: '+p);
 }
 const assessment = page('resources/assessment/assessment-start-here.html');

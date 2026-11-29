@@ -9,10 +9,12 @@ This repository contains a working static web interface plus structured metadata
 - 95 Clinical Research Core records
 - 31 assessment and screening-tool records
 - 8 Arizona Barrier Support school-toolkit records
-- 134 indexed records total
+- 21 Clinical Handout Library collection records
+- 1 treatment planning metadata record
+- 156 indexed catalog records total (separate from the 813-entry public resource finder)
 - the established library architecture for clinical, family, school, trainee, assessment, Arizona, California, and Spanish-language resources
 
-The site is designed to run directly from GitHub Pages without a build step.
+The site is static and the current production website is hosted on Vercel. Source is public on GitHub; publishing and clinical review are distinct decisions.
 
 ## What belongs here
 

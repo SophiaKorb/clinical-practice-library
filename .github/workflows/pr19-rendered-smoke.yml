@@ -23,6 +23,7 @@ jobs:
         run: |
           npm install --no-save --no-audit --no-fund playwright axe-core@4.10.3
           npx playwright install --with-deps chromium
+          if ! command -v pdftotext >/dev/null; then sudo apt-get update && sudo apt-get install -y poppler-utils; fi
       - name: Serve local candidate and run rendered checks
         run: |
           python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/cpl-pr19-http.log 2>&1 &
@@ -31,11 +32,16 @@ jobs:
             sleep 1
           done
           node scripts/qa/pr19-rendered-smoke.cjs
+          node scripts/qa/nonvisual-access-reconciliation.cjs
+          node scripts/qa/inventory-restoration-rendered.cjs
           node scripts/qa/cpl-pr40-pr41-rendered.cjs
           node scripts/qa/finder-lab-rendered.cjs
           node scripts/qa/finder-release-rendered.cjs
+          node scripts/qa/finder-postdeploy-rendered.cjs
+          node scripts/qa/finder-source-rendered.cjs
           node scripts/qa/diagnosis-hubs-rendered.cjs
           node scripts/qa/diagnosis-all14-rendered.cjs
+          node scripts/qa/clinical-topic-template-rendered.cjs
       - name: Retain CPL review screenshots and printable samples
         if: always()
         uses: actions/upload-artifact@v4
@@ -44,5 +50,7 @@ jobs:
           path: |
             qa-artifacts/pr43/
             qa-artifacts/diagnosis-hubs/
+            qa-artifacts/clinical-topic-editorial/
+            qa-artifacts/nonvisual-access/
           if-no-files-found: warn
           retention-days: 14
