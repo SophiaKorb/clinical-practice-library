@@ -1,0 +1,264 @@
+{
+  "pages": [
+    {
+      "path": "resources/assessment/assessment-start-here.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/es/handouts/hacer-crisis-suicida-mas-segura.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/es/handouts/hacer-mas-segura-crisis-suicida.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/handouts/making-a-suicide-crisis-safer.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/handouts/safety-planning-preparation-sheet.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/handouts/suspected-opioid-overdose.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/therapy/anxiety-exposure-ocd-start-here.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/therapy/trauma-ptsd-start-here.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/handouts/grounding.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/handouts/my-grounding-menu.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/therapy/trauma-ptsd-practical-toolkit.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/trauma/caregiver-family-youth-trauma-resources.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/trauma/children-families-trauma-curated-clinical-guide.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/trauma/foster-kinship-adoption-child-welfare.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/trauma/start-here-families-children-trauma.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/trauma/trauma-school-neurodevelopment-crosswalk.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/assessment/adhd-autism-trauma-differential-matrix.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/assessment/broad-intake-depression-anxiety-outcomes.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/assessment/broad-intake-form-downloads.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/assessment/free-official-measure-source-guide.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/assessment/functioning-disability-formal-testing.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/assessment/functioning-formal-testing-downloads.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/assessment/ocd-bipolar-psychosis-substance-use-form-downloads.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/assessment/ocd-bipolar-psychosis-substance-use.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/assessment/pediatric-developmental-form-downloads.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/assessment/pediatric-developmental-neurodevelopmental.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/assessment/spanish-assessment-forms.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/assessment/trauma-ptsd-dissociation-safety.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/assessment/trauma-safety-form-downloads.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/es/formularios-oficiales-evaluacion.html",
+      "target": "main-content"
+    },
+    {
+      "path": "guides/adhd.html",
+      "target": "main-content"
+    },
+    {
+      "path": "guides/anxiety.html",
+      "target": "main-content"
+    },
+    {
+      "path": "guides/arizona-school-support-process.html",
+      "target": "main-content"
+    },
+    {
+      "path": "guides/autism.html",
+      "target": "main-content"
+    },
+    {
+      "path": "guides/depression.html",
+      "target": "main-content"
+    },
+    {
+      "path": "guides/dyscalculia.html",
+      "target": "main-content"
+    },
+    {
+      "path": "guides/dysgraphia.html",
+      "target": "main-content"
+    },
+    {
+      "path": "guides/dyslexia.html",
+      "target": "main-content"
+    },
+    {
+      "path": "guides/odd-persistent-conflict-behavior.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/clinical-depth/self-harm-safety-continuity.html",
+      "target": "content"
+    },
+    {
+      "path": "resources/clinical-depth/substance-use-cooccurring-care.html",
+      "target": "content"
+    },
+    {
+      "path": "resources/clinical-depth/complex-dissociation-functional-care.html",
+      "target": "content"
+    },
+    {
+      "path": "resources/therapy/treatment-plan-menu.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/therapy/start-here-therapy-resource-shelves.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/start-here.html",
+      "target": "routes"
+    },
+    {
+      "path": "resources/index.html",
+      "target": "main-content"
+    },
+    {
+      "path": "resources/qa-status.html",
+      "target": "main"
+    }
+  ],
+  "shelves": [
+    [
+      "/resources/therapy/cbt-behavioral-activation-start-here.html",
+      "/resources/therapy/cbt-behavioral-activation-practical-toolkit.html"
+    ],
+    [
+      "/resources/therapy/anxiety-exposure-ocd-start-here.html",
+      "/resources/therapy/anxiety-exposure-ocd-practical-toolkit.html"
+    ],
+    [
+      "/resources/therapy/act-psychological-flexibility-start-here.html",
+      "/resources/therapy/act-psychological-flexibility-practical-toolkit.html"
+    ],
+    [
+      "/resources/therapy/dbt-informed-emotion-regulation-start-here.html",
+      "/resources/therapy/dbt-informed-emotion-regulation-practical-toolkit.html"
+    ],
+    [
+      "/resources/therapy/trauma-ptsd-start-here.html",
+      "/resources/therapy/trauma-ptsd-practical-toolkit.html"
+    ],
+    [
+      "/resources/therapy/child-adolescent-parenting-family-start-here.html",
+      "/resources/therapy/child-adolescent-parenting-family-practical-toolkit.html"
+    ],
+    [
+      "/resources/therapy/motivational-interviewing-substance-use-start-here.html",
+      "/resources/therapy/motivational-interviewing-substance-use-practical-toolkit.html"
+    ],
+    [
+      "/resources/therapy/psychosis-smi-rehabilitation-start-here.html",
+      "/resources/therapy/psychosis-smi-rehabilitation-practical-toolkit.html"
+    ],
+    [
+      "/resources/therapy/sleep-pain-health-psychology-start-here.html",
+      "/resources/therapy/sleep-pain-health-psychology-practical-toolkit.html"
+    ],
+    [
+      "/resources/therapy/personality-complex-presentations-start-here.html",
+      "/resources/therapy/personality-complex-presentations-practical-toolkit.html"
+    ],
+    [
+      "/resources/therapy/relational-supportive-psychodynamic-start-here.html",
+      "/resources/therapy/relational-supportive-psychodynamic-practical-toolkit.html"
+    ],
+    [
+      "/resources/therapy/neurodevelopmental-executive-function-start-here.html",
+      "/resources/therapy/neurodevelopmental-executive-function-practical-toolkit.html"
+    ]
+  ],
+  "tables": [
+    {
+      "path": "resources/clinical-depth/self-harm-safety-continuity.html",
+      "labels": [
+        "Clinical formulation questions and next-step comparison"
+      ]
+    },
+    {
+      "path": "resources/clinical-depth/substance-use-cooccurring-care.html",
+      "labels": [
+        "Substance use assessment and competing explanations table",
+        "Substance use treatment selection and referral table"
+      ]
+    },
+    {
+      "path": "resources/clinical-depth/complex-dissociation-functional-care.html",
+      "labels": [
+        "Dissociation differential diagnosis comparison table",
+        "Dissociation treatment and reassessment comparison table"
+      ]
+    }
+  ]
+}

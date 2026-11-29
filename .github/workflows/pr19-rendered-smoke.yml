@@ -32,6 +32,7 @@ jobs:
             sleep 1
           done
           node scripts/qa/pr19-rendered-smoke.cjs
+          node scripts/qa/nonvisual-access-reconciliation.cjs
           node scripts/qa/cpl-pr40-pr41-rendered.cjs
           node scripts/qa/finder-lab-rendered.cjs
           node scripts/qa/finder-release-rendered.cjs
@@ -49,5 +50,6 @@ jobs:
             qa-artifacts/pr43/
             qa-artifacts/diagnosis-hubs/
             qa-artifacts/clinical-topic-editorial/
+            qa-artifacts/nonvisual-access/
           if-no-files-found: warn
           retention-days: 14
