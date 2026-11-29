@@ -92,7 +92,8 @@ const sampleFormats=['index','care-partner','case','client-workbook','formulatio
     assert.equal(await evidence.count(),1,'Scoped evidence selector '+slug+'/'+format);
     assert.equal(await evidence.locator('summary').innerText(),'Evidence and appropriate use');
     assert.equal(await evidence.evaluate(el=>el.open),false,'Evidence should start closed '+slug+'/'+format);
-    const firstCitation=(await evidence.locator('ul li a').first().innerText()).replace(/\s+/g,' ').trim();
+    const firstCitation=(await evidence.locator('ul li a').first().textContent()).replace(/\s+/g,' ').trim();
+    assert(firstCitation.length>5,'Empty citation expectation '+slug+'/'+format);
     const pdf=await printPage.pdf({format:'Letter',printBackground:false});
     const text=execFileSync('pdftotext',['-','-'],{input:pdf,maxBuffer:8*1024*1024}).toString().replace(/\s+/g,' ');
     assert(text.includes('These original teaching aids have not been independently validated as assessment or treatment protocols.'),'Printed validation caution omitted '+slug+'/'+format);
