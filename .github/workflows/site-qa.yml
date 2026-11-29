@@ -37,6 +37,7 @@ jobs:
       - run: node tests/finder-postdeploy-review.cjs
       - run: node tests/finder-source-audit.cjs
       - run: node tests/finder-spanish-journeys.cjs
+      - run: node tests/finder-spanish-topic-discovery.cjs
       - run: node tests/adult-adhd-collection-qa.cjs
       - run: node tests/diagnosis-resource-hubs.cjs
       - run: node tests/condition-case-management.cjs

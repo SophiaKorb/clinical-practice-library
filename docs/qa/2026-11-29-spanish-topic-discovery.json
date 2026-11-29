@@ -1,0 +1,249 @@
+{
+  "/resources/es/school/clinical/ansiedad.html": {
+    "diagnosis": [
+      "Anxiety / OCD"
+    ],
+    "aliases": [
+      "anxiety",
+      "anxiety school supports",
+      "school anxiety"
+    ]
+  },
+  "/resources/es/school/clinical/depresion.html": {
+    "diagnosis": [
+      "Depression"
+    ],
+    "aliases": [
+      "depression",
+      "school depression supports"
+    ]
+  },
+  "/resources/es/school/clinical/discalculia.html": {
+    "diagnosis": [
+      "Learning disorders"
+    ],
+    "aliases": [
+      "dyscalculia",
+      "specific learning disorder in mathematics"
+    ]
+  },
+  "/resources/es/school/clinical/disgrafia.html": {
+    "diagnosis": [
+      "Learning disorders"
+    ],
+    "aliases": [
+      "dysgraphia",
+      "specific learning disorder in written expression"
+    ]
+  },
+  "/resources/es/school/clinical/dislexia.html": {
+    "diagnosis": [
+      "Learning disorders"
+    ],
+    "aliases": [
+      "dyslexia",
+      "specific learning disorder in reading"
+    ]
+  },
+  "/resources/es/school/clinical/tdah.html": {
+    "diagnosis": [
+      "ADHD"
+    ],
+    "aliases": [
+      "ADHD",
+      "school ADHD supports"
+    ]
+  },
+  "/resources/es/school/plain/ansiedad.html": {
+    "diagnosis": [
+      "Anxiety / OCD"
+    ],
+    "aliases": [
+      "anxiety",
+      "anxiety school supports",
+      "plain language"
+    ]
+  },
+  "/resources/es/school/homeschool/ansiedad.html": {
+    "diagnosis": [
+      "Anxiety / OCD"
+    ],
+    "aliases": [
+      "anxiety",
+      "anxiety homeschool supports"
+    ]
+  },
+  "/resources/es/handouts/comprender-conducta-ninos-autistas.html": {
+    "diagnosis": [
+      "Autism"
+    ],
+    "aliases": [
+      "autism",
+      "autistic children",
+      "caregiver behavior support"
+    ]
+  },
+  "/resources/es/handouts/conducta-ninos-autistas.html": {
+    "diagnosis": [
+      "Autism"
+    ],
+    "aliases": [
+      "autism",
+      "autistic children",
+      "caregiver behavior support"
+    ]
+  },
+  "/resources/es/handouts/cuando-evitar-hace-crecer-ansiedad.html": {
+    "diagnosis": [
+      "Anxiety / OCD"
+    ],
+    "aliases": [
+      "anxiety",
+      "avoidance",
+      "exposure"
+    ]
+  },
+  "/resources/es/school/plain/depresion.html": {
+    "diagnosis": [
+      "Depression"
+    ],
+    "aliases": [
+      "depression",
+      "depression school supports",
+      "plain language"
+    ]
+  },
+  "/resources/es/school/homeschool/depresion.html": {
+    "diagnosis": [
+      "Depression"
+    ],
+    "aliases": [
+      "depression",
+      "depression homeschool supports"
+    ]
+  },
+  "/resources/es/school/plain/discalculia.html": {
+    "diagnosis": [
+      "Learning disorders"
+    ],
+    "aliases": [
+      "dyscalculia",
+      "specific learning disorder in mathematics"
+    ]
+  },
+  "/resources/es/school/homeschool/discalculia.html": {
+    "diagnosis": [
+      "Learning disorders"
+    ],
+    "aliases": [
+      "dyscalculia",
+      "specific learning disorder in mathematics"
+    ]
+  },
+  "/resources/es/school/plain/disgrafia.html": {
+    "diagnosis": [
+      "Learning disorders"
+    ],
+    "aliases": [
+      "dysgraphia",
+      "specific learning disorder in written expression"
+    ]
+  },
+  "/resources/es/school/homeschool/disgrafia.html": {
+    "diagnosis": [
+      "Learning disorders"
+    ],
+    "aliases": [
+      "dysgraphia",
+      "specific learning disorder in written expression"
+    ]
+  },
+  "/resources/es/school/plain/dislexia.html": {
+    "diagnosis": [
+      "Learning disorders"
+    ],
+    "aliases": [
+      "dyslexia",
+      "specific learning disorder in reading"
+    ]
+  },
+  "/resources/es/school/homeschool/dislexia.html": {
+    "diagnosis": [
+      "Learning disorders"
+    ],
+    "aliases": [
+      "dyslexia",
+      "specific learning disorder in reading"
+    ]
+  },
+  "/resources/es/handouts/hacer-espacio-duelo.html": {
+    "diagnosis": [
+      "Grief / bereavement"
+    ],
+    "aliases": [
+      "grief",
+      "bereavement",
+      "loss"
+    ]
+  },
+  "/resources/es/handouts/hacer-dormir-mas-probable.html": {
+    "diagnosis": [
+      "Sleep conditions"
+    ],
+    "aliases": [
+      "sleep",
+      "sleep routines",
+      "sleep hygiene"
+    ]
+  },
+  "/resources/es/handouts/mi-mapa-duelo.html": {
+    "diagnosis": [
+      "Grief / bereavement"
+    ],
+    "aliases": [
+      "grief",
+      "bereavement",
+      "loss"
+    ]
+  },
+  "/resources/es/handouts/pasos-pequenos-depresion.html": {
+    "diagnosis": [
+      "Depression"
+    ],
+    "aliases": [
+      "depression",
+      "behavioral activation",
+      "small steps"
+    ]
+  },
+  "/resources/es/handouts/plan-incertidumbre-epr.html": {
+    "diagnosis": [
+      "Anxiety / OCD"
+    ],
+    "aliases": [
+      "anxiety",
+      "OCD",
+      "ERP",
+      "exposure and response prevention"
+    ]
+  },
+  "/resources/es/school/plain/tdah.html": {
+    "diagnosis": [
+      "ADHD"
+    ],
+    "aliases": [
+      "ADHD",
+      "ADHD school supports",
+      "plain language"
+    ]
+  },
+  "/resources/es/school/homeschool/tdah.html": {
+    "diagnosis": [
+      "ADHD"
+    ],
+    "aliases": [
+      "ADHD",
+      "ADHD homeschool supports"
+    ]
+  }
+}

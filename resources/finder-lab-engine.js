@@ -117,6 +117,257 @@ var SOURCE_REVIEW=(typeof module==='object'&&module.exports&&typeof require==='f
   ?require('./finder-source-review.js'):(typeof globalThis!=='undefined'&&globalThis.CPLFinderSourceReview||{});
 var SPANISH_EQUIVALENTS=(typeof module==='object'&&module.exports&&typeof require==='function')
   ?require('./finder-spanish-equivalents.js'):(typeof globalThis!=='undefined'&&globalThis.CPLFinderSpanishEquivalents||{});
+// Narrow title-grounded Spanish subject aliases, recovered from PR #35.
+// Do not infer age, role, treatment fit, or provider eligibility from a topic name.
+var SPANISH_TOPIC_DISCOVERY={
+  "/resources/es/school/clinical/ansiedad.html": {
+    "diagnosis": [
+      "Anxiety / OCD"
+    ],
+    "aliases": [
+      "anxiety",
+      "anxiety school supports",
+      "school anxiety"
+    ]
+  },
+  "/resources/es/school/clinical/depresion.html": {
+    "diagnosis": [
+      "Depression"
+    ],
+    "aliases": [
+      "depression",
+      "school depression supports"
+    ]
+  },
+  "/resources/es/school/clinical/discalculia.html": {
+    "diagnosis": [
+      "Learning disorders"
+    ],
+    "aliases": [
+      "dyscalculia",
+      "specific learning disorder in mathematics"
+    ]
+  },
+  "/resources/es/school/clinical/disgrafia.html": {
+    "diagnosis": [
+      "Learning disorders"
+    ],
+    "aliases": [
+      "dysgraphia",
+      "specific learning disorder in written expression"
+    ]
+  },
+  "/resources/es/school/clinical/dislexia.html": {
+    "diagnosis": [
+      "Learning disorders"
+    ],
+    "aliases": [
+      "dyslexia",
+      "specific learning disorder in reading"
+    ]
+  },
+  "/resources/es/school/clinical/tdah.html": {
+    "diagnosis": [
+      "ADHD"
+    ],
+    "aliases": [
+      "ADHD",
+      "school ADHD supports"
+    ]
+  },
+  "/resources/es/school/plain/ansiedad.html": {
+    "diagnosis": [
+      "Anxiety / OCD"
+    ],
+    "aliases": [
+      "anxiety",
+      "anxiety school supports",
+      "plain language"
+    ]
+  },
+  "/resources/es/school/homeschool/ansiedad.html": {
+    "diagnosis": [
+      "Anxiety / OCD"
+    ],
+    "aliases": [
+      "anxiety",
+      "anxiety homeschool supports"
+    ]
+  },
+  "/resources/es/handouts/comprender-conducta-ninos-autistas.html": {
+    "diagnosis": [
+      "Autism"
+    ],
+    "aliases": [
+      "autism",
+      "autistic children",
+      "caregiver behavior support"
+    ]
+  },
+  "/resources/es/handouts/conducta-ninos-autistas.html": {
+    "diagnosis": [
+      "Autism"
+    ],
+    "aliases": [
+      "autism",
+      "autistic children",
+      "caregiver behavior support"
+    ]
+  },
+  "/resources/es/handouts/cuando-evitar-hace-crecer-ansiedad.html": {
+    "diagnosis": [
+      "Anxiety / OCD"
+    ],
+    "aliases": [
+      "anxiety",
+      "avoidance",
+      "exposure"
+    ]
+  },
+  "/resources/es/school/plain/depresion.html": {
+    "diagnosis": [
+      "Depression"
+    ],
+    "aliases": [
+      "depression",
+      "depression school supports",
+      "plain language"
+    ]
+  },
+  "/resources/es/school/homeschool/depresion.html": {
+    "diagnosis": [
+      "Depression"
+    ],
+    "aliases": [
+      "depression",
+      "depression homeschool supports"
+    ]
+  },
+  "/resources/es/school/plain/discalculia.html": {
+    "diagnosis": [
+      "Learning disorders"
+    ],
+    "aliases": [
+      "dyscalculia",
+      "specific learning disorder in mathematics"
+    ]
+  },
+  "/resources/es/school/homeschool/discalculia.html": {
+    "diagnosis": [
+      "Learning disorders"
+    ],
+    "aliases": [
+      "dyscalculia",
+      "specific learning disorder in mathematics"
+    ]
+  },
+  "/resources/es/school/plain/disgrafia.html": {
+    "diagnosis": [
+      "Learning disorders"
+    ],
+    "aliases": [
+      "dysgraphia",
+      "specific learning disorder in written expression"
+    ]
+  },
+  "/resources/es/school/homeschool/disgrafia.html": {
+    "diagnosis": [
+      "Learning disorders"
+    ],
+    "aliases": [
+      "dysgraphia",
+      "specific learning disorder in written expression"
+    ]
+  },
+  "/resources/es/school/plain/dislexia.html": {
+    "diagnosis": [
+      "Learning disorders"
+    ],
+    "aliases": [
+      "dyslexia",
+      "specific learning disorder in reading"
+    ]
+  },
+  "/resources/es/school/homeschool/dislexia.html": {
+    "diagnosis": [
+      "Learning disorders"
+    ],
+    "aliases": [
+      "dyslexia",
+      "specific learning disorder in reading"
+    ]
+  },
+  "/resources/es/handouts/hacer-espacio-duelo.html": {
+    "diagnosis": [
+      "Grief / bereavement"
+    ],
+    "aliases": [
+      "grief",
+      "bereavement",
+      "loss"
+    ]
+  },
+  "/resources/es/handouts/hacer-dormir-mas-probable.html": {
+    "diagnosis": [
+      "Sleep conditions"
+    ],
+    "aliases": [
+      "sleep",
+      "sleep routines",
+      "sleep hygiene"
+    ]
+  },
+  "/resources/es/handouts/mi-mapa-duelo.html": {
+    "diagnosis": [
+      "Grief / bereavement"
+    ],
+    "aliases": [
+      "grief",
+      "bereavement",
+      "loss"
+    ]
+  },
+  "/resources/es/handouts/pasos-pequenos-depresion.html": {
+    "diagnosis": [
+      "Depression"
+    ],
+    "aliases": [
+      "depression",
+      "behavioral activation",
+      "small steps"
+    ]
+  },
+  "/resources/es/handouts/plan-incertidumbre-epr.html": {
+    "diagnosis": [
+      "Anxiety / OCD"
+    ],
+    "aliases": [
+      "anxiety",
+      "OCD",
+      "ERP",
+      "exposure and response prevention"
+    ]
+  },
+  "/resources/es/school/plain/tdah.html": {
+    "diagnosis": [
+      "ADHD"
+    ],
+    "aliases": [
+      "ADHD",
+      "ADHD school supports",
+      "plain language"
+    ]
+  },
+  "/resources/es/school/homeschool/tdah.html": {
+    "diagnosis": [
+      "ADHD"
+    ],
+    "aliases": [
+      "ADHD",
+      "ADHD homeschool supports"
+    ]
+  }
+};
 var NEEDS=['clinical','worksheet','caregiver','assessment','school','referral','training','education','collection'];
 var AUDIENCES=['client','caregiver','clinician','case_manager','school_team','trainee'];
 var POPULATIONS=['birth5','children','teens','adults'];
@@ -247,6 +498,7 @@ function meta(r){
    family:base,verifiedSpanishEquivalent:!!duplicate,duplicateStatus:duplicate&&duplicate.status||'',
    preferredSpanishUrl:duplicate&&duplicate.canonical||'',reviewedSource:!!reviewed,
    reviewTerms:reviewed&&reviewed.terms||[],
+   topicDiscovery:SPANISH_TOPIC_DISCOVERY[r.url]||null,
    provenance:reviewed?'Reviewed against original CPL page introduction; not validated suitability':'Derived only from catalog, title and path; not validated suitability',
    isExternal:!!r.externalUrl,language:/^\/resources\/es\//.test(r.url||'')?'es':'en',
    format:(r.url||'').endsWith('.pdf')?'PDF':'Web page'};
@@ -286,7 +538,7 @@ function textFields(item){
    serviceWords='housing shelter food employment foster parenting pregnancy pregnant disability crisis'.split(' '),
    serviceDescription=norm(r.description||''),
    sourceServices=r.communityCollection==='transition-age'?serviceWords.filter(function(w){return hasWord(serviceDescription,w);}).join(' '):'',
-   terms=canonical(safeArray(r.searchTerms).join(' ')+(r.communityCollection==='transition-age'?' TAY transition age '+sourceServices:'')),
+   terms=canonical(safeArray(r.searchTerms).concat(item.topicDiscovery?item.topicDiscovery.aliases:[]).join(' ')+(r.communityCollection==='transition-age'?' TAY transition age '+sourceServices:'')),
    metadata=canonical(Object.values(tags).flat().join(' '));
  return {title:title,url:url,terms:terms,review:canonical(safeArray(item.reviewTerms).join(' ')),tags:metadata};
 }
@@ -358,6 +610,8 @@ function matchesFilters(item,state){
      var target=ages[advanced[k]];
      if(target&&!target.some(a=>item.population.includes(a)))return false;
      if(advanced[k]==='Across ages / adapt to person'&&!item.acrossAges)return false;
+   }else if(k==='diagnosis'&&item.topicDiscovery){
+     if(!safeArray(item.original.tags&&item.original.tags[k]).concat(item.topicDiscovery.diagnosis).includes(advanced[k]))return false;
    }else if(!safeArray(item.original.tags&&item.original.tags[k]).includes(advanced[k]))return false;
  }
  return true;
