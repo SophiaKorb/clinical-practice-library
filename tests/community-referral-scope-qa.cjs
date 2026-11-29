@@ -27,7 +27,8 @@ assert(!scarleteen.minimumAge,'Do not age-gate Scarleteen public education using
 assert(online.includes('Separate direct help (chat, text and message boards) is for ages 13 and up; public reading materials have no stated minimum age.'),'Scarleteen service-specific age disclosure missing');
 assert(online.includes('href="https://translifeline.org/hotline/"'),'Canonical primary-provider hotline missing');
 assert(!online.includes('href="https://apply.translifeline.org/hotline/"'),'Outdated alternate hotline destination');
-assert(loc.includes('older passport instructions that conflict with current')&&loc.includes('https://travel.state.gov/en/passports/apply/unique-needs/sex-markers.html'),'STARS legal caveat must link to issuing agency');
+const stars=loc.match(/<article\b[^>]*\bid="stars-name"[^>]*>[\s\S]*?<\/article>/)?.[0]||'';
+assert(/older passport instructions (?:that )?conflict with current/.test(stars)&&stars.includes('https://travel.state.gov/en/passports/apply/unique-needs/sex-markers.html'),'STARS legal caveat must link to issuing agency in the correct listing');
 // The old menu/caret belonged to the now-frozen classic finder, not the canonical finder.
 assert(finder.includes('/resources/finder-live-ui.js'),'Canonical finder missing its current navigation');
 assert.equal(data.resources.length,813,'Do not lose or add unrelated finder resources');

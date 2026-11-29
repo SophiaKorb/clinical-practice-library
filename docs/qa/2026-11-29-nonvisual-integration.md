@@ -36,3 +36,7 @@ Head 33676ee265bf439bfce4f42f2ca9cb0f10001199 site run 46269005294 failed the hi
 ### Prior #90 closed-evidence print finding and hash guards
 
 Read canonical QA Evidence Notion record: the prior locally tested print-only correction (7f7124bb909649fbd1ae1866ac314bacff2b5b5f, not remotely pushed) used a selector scoped to the last direct main disclosure with evidence list; 175/175 PDFs passed locally on that prior source. Integrate the scoped CSS on the current review branch and require actual Letter PDF extracted caution and first citation for every one of the 175 formats with evidence closed, verifying screen state is unchanged. No visual-tool feature addition. Current integrated exact-head test still required. Two inherited diagnosis guard tests explicitly accept the precise audited catalog blob c3ea2cb2d3b12f7dbf676f07b070fbd7bf3bb32d, with the full reversible integrity test running separately in site QA. No other hash guard weakened.
+
+### Scoped legal-caution regression
+
+Head 94d38764993257e1876d61c927f47c93edab237d static run 46269430671 failed a literal phrase assertion, despite the current STARS article containing the conflict caution and issuing-agency link. Updated the test to accept the exact grammatical variant and scope both assertions to that specific provider article. No clinical/legal claim changed. Fresh exact-head QA required.
