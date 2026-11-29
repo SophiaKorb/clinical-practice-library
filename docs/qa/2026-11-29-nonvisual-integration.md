@@ -12,3 +12,7 @@ DRAFT partial candidate; no release authorization. Production frozen at 30645486
 ## Finder and provider-reader reconciliation (second checkpoint)
 
 Integrated #63 source-constrained TAY search aliases and #64 results jump/focus with browser and static regressions, preserving original 813 catalog records. #69 dated November 17 source notes for Project FOCUS, Teen Lifeline, and La Frontera now replace the three exact older reader entries only; preserve conflicting official intake/consent/text-route statements and verify before referral. No new source retrieval claimed. Original guide text/PDF, catalog descriptions and metadata unchanged; remaining catalog/provider reconciliation is open. Retain all previous tests and add 640px reflow equivalent. New exact-head CI required.
+
+## Test-harness correction
+
+Head 7d49ba29cc1900ea4b80b379f96896dd6da994e8: site 46267979980 PASS, integrated print 46267980474 PASS, TAY print 46267980007 PASS; rendered 46267980001 FAIL at line 98 (job 141362166077) because the result-jump check ran while on the preserved classic finder. Restored an explicit canonical-finder navigation before checking the new link; kept all assertions. Fresh exact-head CI required. The earlier smoke and combined checks reported 159 and 209 checks with zero failures, but are not a substitute for the failed full run.

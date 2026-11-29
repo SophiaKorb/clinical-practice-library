@@ -95,6 +95,7 @@ fs.mkdirSync(dir,{recursive:true});
    await page.goto(base+'/resources/clinical-resource-finder-classic.html?q=IEP',{waitUntil:'networkidle'});
    await page.waitForSelector('.finder-card');
    assert(await page.locator('.finder-card').count()>0,'Preserved classic finder not functional');
+   await page.goto(base+'/resources/clinical-resource-finder.html',{waitUntil:'networkidle'});
    assert(await page.locator('#lab-result-shortcut').isVisible(),'Result-jump link not visible');
    await page.locator('#lab-q').fill('IEP');
    await page.locator('.search-action').click();
