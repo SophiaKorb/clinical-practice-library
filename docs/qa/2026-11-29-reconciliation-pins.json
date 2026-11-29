@@ -1,0 +1,151 @@
+{
+  "production": "306454869e52bf99c88ea69e497c6f7ec27763f7",
+  "branches": [
+    {
+      "pr": 3,
+      "base": "b441610d5656929602477c0e57984ff95ea5e328",
+      "head": "30058086a2d77cce6088f4feefbc2fa17b805e58"
+    },
+    {
+      "pr": 7,
+      "base": "2b8c5ba1d66fa397548c9c10a006d764d8c1018b",
+      "head": "a125a5a3192f5d9269da83c9c89b9d3f699b7722"
+    },
+    {
+      "pr": 10,
+      "base": "0dd09acba692c8044c7d83e191d275bf866207df",
+      "head": "31b5f6e5efde132f8c07c379b6b0a1ffac19c6e7"
+    },
+    {
+      "pr": 22,
+      "base": "eee0cb60c0df87fe759de0b84a5b8fa9eeb8b277",
+      "head": "df872ec51dc228d125b4b41f417d0568da254319"
+    },
+    {
+      "pr": 23,
+      "base": "eee0cb60c0df87fe759de0b84a5b8fa9eeb8b277",
+      "head": "4230b7efc3a42a06b29d1bcb0c43f9e9cdb97641"
+    },
+    {
+      "pr": 25,
+      "base": "eee0cb60c0df87fe759de0b84a5b8fa9eeb8b277",
+      "head": "2c7886bd882149a871b40df1b02d5c05410ee0d9"
+    },
+    {
+      "pr": 26,
+      "base": "2c7886bd882149a871b40df1b02d5c05410ee0d9",
+      "head": "26f9eacc0708ab6a8b82ff179554f66609638ccf"
+    },
+    {
+      "pr": 27,
+      "base": "26f9eacc0708ab6a8b82ff179554f66609638ccf",
+      "head": "1e5fe0c5a29ef0f89825d93e62f72d8fed7a2b9c"
+    },
+    {
+      "pr": 28,
+      "base": "1e5fe0c5a29ef0f89825d93e62f72d8fed7a2b9c",
+      "head": "43d45af194a91940b6a19342d204bee2275a24c0"
+    },
+    {
+      "pr": 29,
+      "base": "43d45af194a91940b6a19342d204bee2275a24c0",
+      "head": "673db99cfea949d8bd47e71c4f24a6b14d8c263f"
+    },
+    {
+      "pr": 30,
+      "base": "43d45af194a91940b6a19342d204bee2275a24c0",
+      "head": "0a4ee280d1751b35855b461fae479751d08ecf2f"
+    },
+    {
+      "pr": 35,
+      "base": "45a3d43ef64fc0f1ebe6cd478f9d29d1bcafbc1b",
+      "head": "44ed4217080599b2c708c229071e645e927345b5"
+    },
+    {
+      "pr": 42,
+      "base": "b1d4ec63e4f395e4b64f786fefaf3c37a84cac24",
+      "head": "08c8eeb373331162a7ec4cac2a8fb7be32c2a900"
+    },
+    {
+      "pr": 54,
+      "base": "7dd9ec3b97ebd79a1795d510282e9650722a306d",
+      "head": "15a518d74807abff6e9328d454fcc4dc66241be8"
+    },
+    {
+      "pr": 59,
+      "base": "90730a3697833afcdb20efff4e94c6593b21da85",
+      "head": "8863d7f04698c6806925361e1a0ee4d9bdca129d"
+    },
+    {
+      "pr": 68,
+      "base": "6e2daa24407d43b8000f8e5a68819f3e75e27d34",
+      "head": "960a28bb0d89786f9edd49ca8faaa3c506bf778c"
+    },
+    {
+      "pr": 70,
+      "base": "6e2daa24407d43b8000f8e5a68819f3e75e27d34",
+      "head": "e4ca813f7b501916e59d96f148dfc9ad0a371ad1"
+    },
+    {
+      "pr": 71,
+      "base": "e4ca813f7b501916e59d96f148dfc9ad0a371ad1",
+      "head": "bd3e544641c2862e41eee35b5237ac570f0eef37"
+    },
+    {
+      "pr": 72,
+      "base": "b9b77a47dc4d5181770c5ae859f8951e426fbb54",
+      "head": "244077f2460fff5beb8f4e7150625bc7e4b43c7b"
+    },
+    {
+      "pr": 74,
+      "base": "b9b77a47dc4d5181770c5ae859f8951e426fbb54",
+      "head": "77cb6cea0758bd793332b4bbea7d0f7fe53fb77d"
+    },
+    {
+      "pr": 75,
+      "base": "99b290b46b30a5a945213aefe74fbfcf46ecfe70",
+      "head": "79e8a7c601fb433f979f5bf33f95419243fe7d76"
+    },
+    {
+      "pr": 77,
+      "base": "99b290b46b30a5a945213aefe74fbfcf46ecfe70",
+      "head": "6a9ec145438f614134c9f62fe3b86d1b12da62d3"
+    },
+    {
+      "pr": 83,
+      "base": "81f2b6327c83087153d5e74c053957f67d9bfced",
+      "head": "464cfc3d1a60904413e5fb038564487a4f4ebe0b"
+    },
+    {
+      "pr": 85,
+      "base": "81f2b6327c83087153d5e74c053957f67d9bfced",
+      "head": "6d34f8b24320acc71bf4c4b5f4b803c4e2334b50"
+    },
+    {
+      "pr": 49,
+      "base": "af79333d1317c1d4dbce0798aafe14df49644c34",
+      "head": "5582ec37ae8625f1977750d4ca8b4da53684e1f9"
+    },
+    {
+      "pr": 55,
+      "base": "7dd9ec3b97ebd79a1795d510282e9650722a306d",
+      "head": "a626bd6e915f5e504803e0bf7c708f906787bb0e"
+    }
+  ],
+  "heldClinicalTools": [
+    8,
+    9,
+    12,
+    17,
+    18,
+    21,
+    24,
+    79,
+    81,
+    82,
+    91,
+    92,
+    93
+  ],
+  "notes": "#94 mixed: text evidence only in candidate; interactive lab held. Exact comparison, not semantic or clinical approval. #49 and #55 consolidated source lineages; earlier parents preserved."
+}

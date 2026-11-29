@@ -40,3 +40,7 @@ Read canonical QA Evidence Notion record: the prior locally tested print-only co
 ### Scoped legal-caution regression
 
 Head 94d38764993257e1876d61c927f47c93edab237d static run 46269430671 failed a literal phrase assertion, despite the current STARS article containing the conflict caution and issuing-agency link. Updated the test to accept the exact grammatical variant and scope both assertions to that specific provider article. No clinical/legal claim changed. Fresh exact-head QA required.
+
+### Historical branch evidence audit
+
+Added read-only exact-tree/path and reversible-patch checks for 26 pinned historical nonvisual review branches. This is a diagnostic only, not a merge or automatic supersession decision. Distinguish exact review-content matches, reverse-checkable review hunks, still-at-source-base, clean-forward-patch, and diverged files requiring semantic review. Report output is retained in Actions; no source branch changes. New clinical tools explicitly held. Parent education #22 remains separate pending clinical/editorial approval and integration decision. Owner has authorized eventual deployment after full checks; not authorization to waive clinical, rights or accessibility gates.
