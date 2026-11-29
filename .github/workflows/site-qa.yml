@@ -46,6 +46,7 @@ jobs:
       - run: node tests/comprehensive-diagnosis-guides.cjs
       - run: node tests/diagnosis-release-reconciliation.cjs
       - run: node tests/consumer-editorial-boundaries.cjs
+      - run: node tests/clinical-depth-editorial-guards.cjs
       - run: node tests/expanded-external-resources.cjs
       - run: node tests/provider-audit-77.cjs
       - run: node tests/external-provider-eligibility-audit.cjs
