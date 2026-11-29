@@ -33,7 +33,12 @@ assert(indexed.find(i=>i.url==='/resources/clinical-topics/adult-adhd-task-start
 assert(indexed.find(i=>i.url==='/resources/therapy/visual-reasoning-toolkit.html').population.includes('children'),'Adaptable original clinical tool should remain discoverable for children');
 assert(!lab.search(indexed,{q:'IEP'}).groups.some(g=>g.best.item.url==='/resources/birth-to-five/early-intervention-and-preschool.html'),'Incidental IEP tag should not outrank direct IEP records');
 const birth5=indexed.filter(i=>i.population.includes('birth5'));
-assert(birth5.length>20 && birth5.length<52,'Birth–5 should be bounded by supported stage evidence');
+const reviewedSource=require('../resources/finder-source-review.js');
+assert.equal(birth5.length,64,'Birth–5 coverage must match the reconciled, evidence-scoped catalog');
+for(const item of birth5){
+ assert(item.original.tags.stage.includes('Early childhood')||reviewedSource[item.url]?.population?.includes('birth5'),'Missing direct stage or source-review evidence: '+item.url);
+ assert(!(Number.isInteger(item.original.minimumAge)&&item.original.minimumAge>5),'Birth–5 conflicts with minimum age: '+item.url);
+}
 assert(!birth5.some(i=>/eldercare/i.test(i.title)),'Older-adult service wrongly under Birth–5');
 for(const slug of ['index','development-and-screening','communication-and-regulation','relationships-and-trauma','early-intervention-and-preschool','tucson-pima-local-resources']){
  const url='/resources/birth-to-five/'+slug+'.html';

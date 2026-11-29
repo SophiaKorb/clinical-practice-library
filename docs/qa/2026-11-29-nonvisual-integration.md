@@ -24,3 +24,7 @@ Carried the source-reviewed 108-entry overlay, 26 Spanish equivalence URLs/12 fa
 ## #45–49 provider and privacy reconciliation
 
 Compared original 609-row baseline, integrated #49 and current 813-row canonical catalog by stable URL and field. Exactly 170 field-level corrections with zero conflicting fields; all 813 URL identities/order retained. No wholesale older catalog replacement. Four content pages were byte-identical to #49's original base; copied reviewed replacements, merged specific STARS caution into newer community hub without replacing its layout. Moved earlier CSS-only caret repair to actual classic finder (the canonical finder no longer has that menu). Restored four regression suites and two dated source ledgers. Dated Nov 16 source review, not newly verified provider status; clinical/legal review remains required. No PDF changes. Owner later authorized deployment ONLY following completion; other gates remain open.
+
+### Birth–5 regression after provider reconciliation
+
+Head df4c480175136b3ffc9d1fccfe94468a55051dcd site run 46268787262 failed at the inherited arbitrary Birth–5 ceiling (<52). Independently recomputed the population logic from canonical metadata and source overlay: 64 Birth–5 entries; 59 directly tagged Early childhood, 9 supported by inspected source overlay (overlap 4), zero other entries, zero minimum-age contradictions. Replace ceiling with exact reconciled count and per-item evidence/minimum-age assertions; preserve all other ranking, age and source tests. Re-run all exact-head QA.
