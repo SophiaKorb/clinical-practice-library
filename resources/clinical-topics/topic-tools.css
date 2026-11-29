@@ -47,3 +47,12 @@
 .clinical-map.attention-split li:nth-child(3){grid-column:1/-1;border-left:6px solid #336a76;border-right:6px solid #336a76}
 @media(max-width:850px){.clinical-map.context-budget,.clinical-map.attention-split{grid-template-columns:1fr}.clinical-map.context-budget li,.clinical-map.attention-split li{grid-column:1/-1!important}}
 @media print{.clinical-map.context-budget,.clinical-map.attention-split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.clinical-map.context-budget li,.clinical-map.attention-split li{grid-column:span 1!important}.clinical-map.context-budget li:nth-child(5),.clinical-map.attention-split li:nth-child(3){grid-column:1/-1!important}}
+
+/* Preserve evidence and validation cautions in a printed copy even when the
+   direct evidence disclosure is closed. Do not print other closed exercises. */
+@media print{
+  main > details:last-of-type:has(> ul)::details-content{
+    content-visibility:visible!important;
+    height:auto!important;
+  }
+}
