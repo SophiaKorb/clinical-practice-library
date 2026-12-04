@@ -10,6 +10,7 @@ for(const scenario of [
  [{q:'',step:'What to watch next?'},'/resources/therapy/functional-progress-review.html']
 ]) assert.ok(api.search(resources,scenario[0]).some(r=>r.url===scenario[1]),JSON.stringify(scenario));
 assert.ok(api.search(resources,{q:'anxiety clinician'}).length>0,'multiword intersection');assert.equal(api.search(resources,{q:'zz-no-match-zz'}).length,0);
+for(const q of ['constructor','__proto__']) assert.deepEqual(api.search(resources,{q}),resources.filter(r=>api.norm([r.title,r.url,...Object.values(r.tags).flat(),...(r.searchTerms||[])].join(' ')).includes(q)).sort((a,b)=>b.priority-a.priority||a.title.localeCompare(b.title)), 'literal query: '+q);
 const clinicianQueries=[
  ['biting','/resources/clinical-depth/child-caregiver-treatment-selection.html'],
  ['parent coaching','/resources/clinical-depth/child-caregiver-treatment-selection.html'],
