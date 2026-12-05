@@ -29,7 +29,15 @@ let focused;
 class Element{focus(){focused=this;}querySelector(selector){assert.equal(selector,'h3 a');return this.children[0]?.children[0];}constructor(){this.dataset={};this.children=[];this.value='';this.hidden=false;this.textContent='';this.attrs={};this.handlers={};}addEventListener(e,f){this.handlers[e]=f;}setAttribute(k,v){this.attrs[k]=v;}append(...c){this.children.push(...c);}appendChild(c){this.children.push(c);}replaceChildren(){this.children=[];}fire(e='click',event={}){this.handlers[e]?.(event);}}
 const ids=['facet-controls','pathway-guide','finder-query','finder-results','finder-status','finder-empty','finder-more','finder-reset'];const elements=Object.fromEntries(ids.map(id=>[id,new Element()]));const buttons=Object.keys(api.routes).map(step=>{const e=new Element();e.dataset.step=step;return e;});const events={};let url='';const location={pathname:'/resources/clinical-resource-finder.html',search:'?role=bogus',hash:''};
 vm.runInNewContext(fs.readFileSync('resources/clinical-finder.js','utf8'),{globalThis:{CPLFinderData:data},URLSearchParams,location,history:{replaceState(_,__,u){url=u;}},addEventListener:(e,f)=>events[e]=f,document:{getElementById:id=>elements[id],querySelectorAll:()=>buttons,createElement:()=>new Element()}});
-assert.equal(elements['facet-controls'].children.length,8);assert.equal(elements['finder-results'].children.length,24);elements['finder-more'].fire();assert.equal(elements['finder-results'].children.length,48);
+assert.equal(elements['facet-controls'].children.length,8);assert.equal(elements['finder-results'].children.length,24);
+const firstResult=elements['finder-results'].children[0];
+const relatedResources=firstResult.children[3];
+assert.ok(relatedResources,'first result offers related resources');
+relatedResources.open=true;
+elements['finder-more'].fire();
+assert.equal(elements['finder-results'].children.length,48);
+assert.equal(elements['finder-results'].children[0],firstResult,'Show more keeps existing results in place');
+assert.equal(elements['finder-results'].children[0].children[3].open,true,'Show more preserves open related resources');
 assert.equal(focused,elements['finder-results'].children[24].children[0].children[0],'focus moves to the first newly revealed link');
 for(const b of buttons){b.fire();assert.equal(buttons.filter(x=>x.attrs['aria-pressed']==='true').length,1);assert.ok(elements['pathway-guide'].children.length>=3);assert.ok(url.includes('step='));b.fire();assert.equal(buttons.filter(x=>x.attrs['aria-pressed']==='true').length,0);}
 elements['finder-query'].value='zz-no-match-zz';elements['finder-query'].fire('input');assert.equal(elements['finder-results'].children.length,0);assert.equal(elements['finder-empty'].hidden,false);elements['finder-reset'].fire();assert.equal(elements['finder-empty'].hidden,true);assert.equal(elements['finder-results'].children.length,24);
