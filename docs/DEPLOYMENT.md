@@ -2,18 +2,20 @@
 
 ## Production model
 
-**Source repository:** private GitHub repository.
+**Source repository:** Public GitHub repository: `SophiaKorb/clinical-practice-library`.
 
-**Public surface:** the static website only. The site should contain vetted public-facing resources and metadata; working files and admin/project material remain private.
+**Public website:** The static Clinical Practice Library website is hosted on Vercel. The repository itself is public too, so committed source files are publicly readable. Keep private working files and administrative material out of both public surfaces.
 
-### Preferred host: Vercel
+Only vetted public-facing resources, metadata, source links, clinical cautions, and author-created shareable materials belong in the repository or website. Clinical, editorial, rights, and publication review remain required before material is approved for public release.
 
-Connect the private GitHub repository to Vercel and deploy the `main` branch. The current site is static and requires no build command.
+### Vercel
+
+The current site is static and requires no build command. Verify the Vercel project’s production branch and deployment settings before changing hosting or publishing behavior. A draft branch or pull request does not publish the site.
 
 ### GitHub Pages alternative
 
-GitHub Pages can publish from private repositories only on GitHub plans that support Pages for private repositories. The published site is still public. If the account is on GitHub Free, use Vercel rather than making the source repository public solely for hosting.
+GitHub Pages is not the current production host. If hosting changes, verify the repository’s current Pages configuration and review the public output before enabling publication.
 
 ## Publication boundary
 
-Never publish PHI, completed assessment protocols, restricted test content, proprietary scoring materials, or copyrighted full-text research PDFs.
+Never publish PHI, completed assessment protocols, restricted test content, proprietary scoring materials, or copyrighted full-text research PDFs unless redistribution is explicitly permitted.
