@@ -10,7 +10,7 @@ Only vetted public-facing resources, metadata, source links, clinical cautions, 
 
 ### Vercel
 
-The current site is static and requires no build command. Verify the Vercel project’s production branch and deployment settings before changing hosting or publishing behavior. A draft branch or pull request does not publish the site.
+The current site is static and requires no build command. Verify the Vercel project’s production branch and deployment settings before changing hosting or publishing behavior. A branch or draft pull request does not update the production deployment. Verify whether preview deployments are enabled and access-controlled before adding unapproved or sensitive materials.
 
 ### GitHub Pages alternative
 
